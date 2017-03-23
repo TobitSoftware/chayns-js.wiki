@@ -27,7 +27,7 @@ The dialog functions offers you the opportunity to interact with the user as you
 
 ***
 
-### chayns.dialog.alert(title, message)
+### <a name="alert">chayns.dialog.alert(title, message)</a>
 Shows an alert dialog with an 'ok-button'. Its promise returns the value 1, when the button is pressed.
 
 **Parameter**
@@ -46,7 +46,7 @@ chayns.dialog.alert('Alert Dialog', 'This is an alert dialog')
 
 ***
 
-### chayns.dialog.confirm(title, message, buttons)
+### <a name="confirm">chayns.dialog.confirm(title, message, buttons)</a>
 Shows a confirm dialog. You can agree or disagree to this dialog. In the apps there is also the possibility to leave the dialog using the back button or by tapping outside the dialog window (confirmation type: cancel).
 
 **Parameter**
@@ -66,7 +66,7 @@ chayns.dialog.confirm('Confirm Dialog', 'This is a statement to confirm or to de
 
 ***
 
-### chayns.dialog.date(config)
+### <a name="data">chayns.dialog.date(config)</a>
 Shows a date-picker-dialog. The type of dialog can be changed to date, time and date-time.
 
 **Parameter**
@@ -96,7 +96,7 @@ chayns.dialog.date({
 
 ***
 
-### chayns.dialog.select(config)
+### <a name="select">chayns.dialog.select(config)</a>
 Shows a select dialog. The selected values are returned as an array. How to set up the list items is described in the parameters section.
 
 **Parameter**
@@ -137,7 +137,7 @@ chayns.dialog.select({
 
 ***
 
-### chayns.dialog.input(config)
+### <a name="input">chayns.dialog.input(config)</a>
 Shows an input dialog. It gives you the opportunity to enter a text. If 'Yes' is pressed, the dialog will return the given text.
 
 **Parameter**
