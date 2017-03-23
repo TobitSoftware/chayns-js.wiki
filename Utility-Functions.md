@@ -81,3 +81,78 @@ Clears the local storage (WARNING: ALL entries will be deleted!).
 ```JavaScript
 chayns.utils.ls.removeAll()
 ```
+
+## <a name="misc">Miscellaneous</a>
+These functions will support you in different situation but don't refer to the other categories. Take a look at the table of contents to get an overview of the additional chayns functions.
+
+### Table of Contents
+* [chayns.getJwTPayload](#getJwtPayload)
+* [chayns.mod](#mod)
+* [chayns.trim](#trim)
+* [chayns.replacePlaceholder](#replacePlaceholder)
+
+***
+
+### <a name="getJwtPayload">chayns.utils.getJwtPayload(tobitAccessToken)</a>
+Returns the Payload of a tobit accesstoken.
+
+**Parameter**
+* tobitAccessToken : string - The tobitAccessToken from the current user object.
+
+**Result**
+* FacebookUserID : string - The id of the users facebook profile.
+* FirstName : string - The firstname of the current user.
+* LastName : string - The lastname of the current user.
+* PersonID : string - The personId of the current user. For internal usage.
+* LocationID : int - The id of the location this accessToken was generated.
+* TobitUserID : int - The id of the current tobit user.
+* LoginType : int - Specifies whether the user has logged in via facebook or chayns login.
+* isAdmin : boolean - If true the user is member of the chayns manager uac group.
+
+```JavaScript
+console.log(chayns.utils.getJwtPayload(chayns.env.user.tobitAccessToken));
+```
+
+***
+
+### <a name="mod">chayns.utils.mod(number, modulo)
+Gets the modulo of a number.
+
+**Parameter**
+* number : int - An integral.
+* modulo : int - The modulo must be smaller than the number.
+
+```JavaScript
+chayns.dialog.alert('', chayns.utils.mod(28, 5));
+```
+
+*** 
+
+### <a name="trim">chayns.utils.trim(text)</a>
+Deletes unused spaces before and after the text.
+
+**Parameter**
+* text : string - The text that should be formatted.
+
+**Result**
+* trimmedText : string - The text that got trimmed.
+
+```JavaScript
+chayns.dialog.alert('Value', chayns.utils.trim('    Hello World   '))
+```
+
+***
+
+### <a name="replacePlaceholder">chayns.utils.replacePlaceholder(text, replacements)</a>
+Replaces placeholder in a text.
+
+**Parameter**
+* text : string - Text with placeholders
+* parameters : object[] - List of key value pair to replace the placeholders. See the example for more information.
+
+```JavaScript
+chayns.dialog.alert('Value', chayns.utils.replacePlaceholder('Hallo##name##', [{
+ 'key': 'name', //the key to replace in the string
+ 'value': chayns.env.user.name //the value to replace the placeholder with
+}]));
+```
