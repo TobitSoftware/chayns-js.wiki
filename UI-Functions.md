@@ -161,4 +161,4 @@ chayns.dialog.input({
 });
 ```
 
-## ModeSwitch
+## <a name="ModeSwitch">ModeSwitch</a>
