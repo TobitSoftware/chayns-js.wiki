@@ -10,7 +10,7 @@ See the full list below.
 3. WaitCursor
 4. FloatingButton
 
-## Dialog
+## <a name="dialog">Dialog</a>
 The dialog functions offers you the opportunity to interact with the user as you can show five different customizable dialogs.
 
 **Supported Platforms**
