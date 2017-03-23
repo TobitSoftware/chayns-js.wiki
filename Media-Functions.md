@@ -68,7 +68,7 @@ chayns.dialog.alert('',
 
 ***
 
-<a name="addUrl">chayns.ui.gallery.addurl(id, url)</a>
+### <a name="addUrl">chayns.ui.gallery.addurl(id, url)</a>
 This method adds an image url to the gallery and returns true on success.
 
 **Parameter**
