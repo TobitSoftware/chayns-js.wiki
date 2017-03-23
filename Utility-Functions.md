@@ -5,8 +5,6 @@ This page contains some utility functions that will help you checking parameter 
 2. [Local Storage](#localStorage)
 3. [Miscellaneous](#misc)
 
-***
-
 ## <a name="checkTypes">Check Types</a>
 This is a list of functions that can specify whether a variable has the specified type or not. 
 
