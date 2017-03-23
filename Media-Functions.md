@@ -78,3 +78,16 @@ This method adds an image url to the gallery and returns true on success.
 ```JavaScript
 chayns.ui.gallery.addUrl('MyGallery', 'myImage.jpg');
 ```
+
+***
+
+### <a name="removeUrl">chayns.ui.gallery.removeUrl(id, url)</a>
+Removes the urls of the gallery.
+
+**Parameter**
+* id : string - Id of the gallery.
+* url : string - The image url.
+
+```JavaScript
+chayns.ui.gallery.removeUrl('MyGallery', 'myImage.jpg');
+```
