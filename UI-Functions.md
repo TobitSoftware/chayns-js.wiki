@@ -162,3 +162,161 @@ chayns.dialog.input({
 ```
 
 ## <a name="ModeSwitch">ModeSwitch</a>
+The ModeSwitch is used to manage the users permissions and the different views of a Tapp. <br>
+A mode is defined like this: { name: string, default: boolean, value: int }. Name is the shown name of the mode, default is used to set an active mode by default, the value can be used for identifying modes in the callback.
+
+**Supported Platforms**
+* Android
+* iOS
+* ChaynsWeb
+
+**Table of Contents**
+* <a href="init">init</a>
+* <a href="addItem">addItem</a>
+* <a href="changeMode">changeMode</a>
+* <a href="remove">remove</a>
+* <a href="add">add</a>
+
+***
+
+### <a name="init">chayns.ui.modeSwitch.init(config)</a>
+The initialization of the ModeSwitch. It will be shown at the top of the tapp.
+
+**Parameter**
+* config : object - Contains the following parameters.
+* items : object[] - This items are build up like described in the intro. They define the different modes.
+* callback : function - This method will be called everytime the mode changes. The selected items have to be handed over to this callback.
+* headline (optional) : string - Set an individual headline.
+* preventclose (optional) : boolean - Prevents that the ModeSwitch closes itself after switching modes.
+
+**Result**
+* item : object - The item you selected.
+
+```JavaScript
+chayns.ui.modeSwitch.init({
+ items: [{
+  name: chayns.env.user.name, //setting the username as a modes name 
+  value: 0
+ }, {
+  name: 'Administrator',
+  value: 1
+ }],
+ callback: function(data) { 
+  console.log(data);
+ }
+});
+```
+
+*** 
+
+### <a name="addItem">chayns.ui.modeSwitch.addItem(item, index)</a>
+This method allows you to add modes to the ModeSwitch. If you dont set a index, the new mode will be listed last.
+
+**Parameter**
+* item : object - The mode you want to add
+* index (optional) : int - If set, the new mode will be inserted to this position between the existing modes
+
+```JavaScript
+chayns.ui.modeSwitch.addItem({name: 'addItem-test', value: 10}, 1);
+```
+
+*** 
+
+### <a name="changeMode">chayns.ui.modeSwitch.changeMode(item or index)</a>
+This method allows you to manually change the mode. You have to set as parameter either a new mode or the index of an existing mode.
+
+**Parameter**
+* item (optional) : object - The mode you want to add and switch to
+* index (optional) : int - The index of the mode you want to switch to
+
+```JavaScript
+chayns.ui.modeSwitch.changeMode(1);
+//or 
+chayns.ui.modeSwitch.changeMode({
+  name: 'ChangeToThis',
+  value: 13
+});
+```
+
+*** 
+
+### <a name="remove">chayns.ui.modeSwitch.remove()</a>
+This method allows you to hide the ModeSwitch. Use the add function to unhide it.
+
+```JavaScript
+chayns.ui.modeSwitch.remove()
+```
+
+*** 
+
+### <a name="add">chayns.ui.modeSwitch.add()</a>
+This method allows you to show the ModeSwitch, if you used modeSwitch.remove before.
+
+```JavaScript
+chayns.ui.modeSwitch.add()
+```
+
+## <a name="WaitCursor">WaitCursor</a>
+Shows a circular wait cursor in the center of the screen, colored in the Tapps colorscheme.
+
+**Supported Platforms**
+* Android
+* iOS
+* ChaynsWeb
+
+***
+
+### <a name="showWaitCursor">chayns.showWaitCursor()</a>
+Shows the WaitCursor. After 5 seconds the wait cursor will show a text saying 'We are sorry that you have to wait. This takes longer than it should actually do..'. To extend the time until this text show up, the showWaitCursor function can be repeated in a 5 seconds interval, to reset the time.
+
+```JavaScript
+chayns.showWaitCursor()
+```
+
+***
+
+### <a name="hideWaitCursor">chayns.hideWaitCursor()</a>
+Hides the wait cursor.
+
+```JavaScript
+chayns.hideWaitCursor()
+```
+
+## <a name="FloatingButton">Floating Button</a>
+Function to display and hide the floating button. The floating button is fixed in its position and wont move on scroll. It may be customized with given parameters and is placed on the bottom right display.
+
+**Supported Platforms**
+* Android
+* iOS
+* ChaynsWeb
+
+***
+
+### <a name="showFloatingButton">chayns.showFloatingButton(config)</a>
+Shows or updates the floating button.
+
+**Parameter**
+* config : object - An object that contains the other parameters.
+* callback : function - Will be executed onClick.
+* text (optional) : string - Text set inside the button. Replaces the icon.
+* color (optional) : string - ARGB hex-value sets the color of the icon.
+* colorText (optional) : string - ARGB hex-value sets the color of the icons text.
+* icon (optional) : string - Use FontAwesome or FontTS as icon ('fa-' or 'ts-'). The icon will be replaced, if the text property is set. Reference: http://fortawesome.github.io/Font-Awesome/3.2.1/icons/
+
+```JavaScript
+chayns.showFloatingButton({
+  'color': '#225252',
+  'icon': 'fa-plus'
+}, function() {
+  chayns.dialog.alert('', 'FloatingButton pressed');
+});
+```
+
+***
+
+### <a name="hideFloatingButton">chayns.hideFloatingButton()</a>
+Hides the floating button.
+
+```JavaScript
+chayns.hideFloatingButton();
+```
