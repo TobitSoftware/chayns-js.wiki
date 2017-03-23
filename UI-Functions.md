@@ -21,7 +21,7 @@ The dialog functions offers you the opportunity to interact with the user as you
 **Table of Contents**
 * [alert](#alert)
 * [confirm](#confirm)
-* [data](#date)
+* [date](#date)
 * [select](#select)
 * [input](#input)
 
@@ -66,7 +66,7 @@ chayns.dialog.confirm('Confirm Dialog', 'This is a statement to confirm or to de
 
 ***
 
-### <a name="data">chayns.dialog.date(config)</a>
+### <a name="date">chayns.dialog.date(config)</a>
 Shows a date-picker-dialog. The type of dialog can be changed to date, time and date-time.
 
 **Parameter**
