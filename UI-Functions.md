@@ -256,7 +256,7 @@ This method allows you to show the ModeSwitch, if you used modeSwitch.remove bef
 chayns.ui.modeSwitch.add()
 ```
 
-## <a name="WaitCursor">WaitCursor</a>
+## <a name="waitcursor">WaitCursor</a>
 Shows a circular wait cursor in the center of the screen, colored in the Tapps colorscheme.
 
 **Supported Platforms**
@@ -282,7 +282,7 @@ Hides the wait cursor.
 chayns.hideWaitCursor()
 ```
 
-## <a name="FloatingButton">Floating Button</a>
+## <a name="floatingbutton">Floating Button</a>
 Function to display and hide the floating button. The floating button is fixed in its position and wont move on scroll. It may be customized with given parameters and is placed on the bottom right display.
 
 **Supported Platforms**
