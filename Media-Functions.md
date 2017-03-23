@@ -91,3 +91,38 @@ Removes the urls of the gallery.
 ```JavaScript
 chayns.ui.gallery.removeUrl('MyGallery', 'myImage.jpg');
 ```
+
+## <a name="images">Image</a>
+These are useful functions in case you're working with images. You can open images in a lightbox mode or open an upload dialog for images.
+
+**Supported Platforms**
+* Android
+* iOS
+* ChaynsWeb
+
+***
+
+### chayns.openImage(urls, start)
+The images specified in the url array is shown in gallery mode.
+
+**Parameter**
+* urls : string[] - List of image urls.
+* start (optional) : int - If you're providing more than one image, you can specify which image to show at first.
+
+```JavaScript
+chayns.openImage(['https://tobit.com/chayns/Content/img/chayns_intro.png'], 0);
+```
+
+***
+
+### chayns.uploadImage()
+An Upload-Image-Dialog will be opened. The function allows to upload the image directly from the gallery or use the camera to take a photo. The picture is saved on a server for 24 hours and will be deleted afterwards. The callback-function returns the path of the image.
+
+**Result**
+* url : string - The url to the image saved on our server.
+
+```JavaScript
+chayns.uploadImage().then(function(data) {
+ chayns.dialog.alert('Uploaded image to.. ', JSON.stringify(data))
+});
+```
