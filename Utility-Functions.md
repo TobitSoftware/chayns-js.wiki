@@ -30,9 +30,7 @@ This is a list of functions that can specify whether a variable has the specifie
 * chayns.utils.isJwt(parameter)
 * chayns.utils.isUrl(parameter)
 
-***
-
-### <a name="localStorage">Local Storage</a>
+## <a name="localStorage">Local Storage</a>
 The localStorage stores data into the cache of a browser. The data will not be deleted when the browser is closed and will be available on the next use.
 
 **Supported Platforms**
