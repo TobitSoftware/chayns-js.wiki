@@ -126,3 +126,73 @@ chayns.uploadImage().then(function(data) {
  chayns.dialog.alert('Uploaded image to.. ', JSON.stringify(data))
 });
 ```
+
+## <a name="misc">Miscellaneous</a>
+These are some additional functions that are using media elements such like video or sound.
+
+**Table of Contents**
+* [Open Video](#openVideo)
+* [Save Appointment](#saveAppointment)
+* [Play Sound](#playSound)
+
+***
+
+### <a name="openVideo">chayns.openVideo(url)</a>
+The video specified in the URL is shown in video mode.
+
+**Supported Platforms**
+* Android
+* iOS
+* ChaynsWeb
+
+**Parameter**
+* url : string - The url referring to the video to show.
+
+```JavaScript
+chayns.openVideo('https://chayns.tobit.com/medien/locations/378/Videos/510486662298168_1042382722441890_1042382722441890.mp4');
+```
+
+***
+
+### <a name="saveAppointment">chayns.saveAppointment()</a>
+This method allows you to save an appointment to the smarthpone calendar.
+
+**Supported Platforms**
+* Android
+* iOS
+
+**Parameter**
+* name : string - The name of the appointment
+* location : string - The location of the appointment
+* description : string - A description for the appointment
+* start : Date - The start date
+* end : Date - The end date
+
+```JavaScript
+var start = new Date(2015, 4, 22, 00, 00, 00);
+var end = new Date(2015, 4, 25, 23, 59, 00);
+chayns.saveAppointment({
+ 'name': 'Campus-Days',
+ 'location': 'Tobit.Campus, Ahaus',
+ 'description': 'Best time of the year',
+ 'start': start,
+ 'end': end
+});
+```
+
+***
+
+### <a name="playSound">chayns.playSound(url, playOnMute)</a>
+The audio file specified in the URL will be played.
+
+**Supported Platforms**
+* Android
+* iOS
+
+**Parameter**
+* url : string - The url referring to the audio file.
+* playOnMute (optional) : boolean - The sound will be played even if the user device is muted.
+
+```JavaScript
+chayns.playSound('https://archive.org/download/testmp3testfile/mpthreetest.mp3');
+```
