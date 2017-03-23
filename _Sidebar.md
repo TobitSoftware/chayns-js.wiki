@@ -8,7 +8,6 @@
     4. [Device](https://github.com/TobitSoftware/chayns-js/wiki/Environmental-Variables#Device)
     5. [Parameters](https://github.com/TobitSoftware/chayns-js/wiki/Environmental-Variables#Parameters)
     6. [Environment](https://github.com/TobitSoftware/chayns-js/wiki/Environmental-Variables#Environment)
-    7. [Miscellaneous](https://github.com/TobitSoftware/chayns-js/wiki/Environmental-Variables#Miscellaneous)
 4. [Basic Functions](https://github.com/TobitSoftware/chayns-js/wiki/Basic-Functions)
 5. [UI Functions](https://github.com/TobitSoftware/chayns-js/wiki/UI-Functions)
     1. [Dialog](https://github.com/TobitSoftware/chayns-js/wiki/UI-Functions#Dialog)
