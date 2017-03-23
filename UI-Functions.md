@@ -171,11 +171,11 @@ A mode is defined like this: { name: string, default: boolean, value: int }. Nam
 * ChaynsWeb
 
 **Table of Contents**
-* <a href="init">init</a>
-* <a href="addItem">addItem</a>
-* <a href="changeMode">changeMode</a>
-* <a href="remove">remove</a>
-* <a href="add">add</a>
+* <a href="#init">init</a>
+* <a href="#addItem">addItem</a>
+* <a href="#changeMode">changeMode</a>
+* <a href="#remove">remove</a>
+* <a href="#add">add</a>
 
 ***
 
