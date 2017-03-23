@@ -1,1 +1,93 @@
-tba
+These variables represent the current chayns environment. I.e. you can access the user, tapp, site or even the users device.<br>
+The specific properties should be self-explaining. If you still got any questions referring to one of this properties don't hesitate to ask a question.
+
+### Table of Contents
+* [User](#User)
+* [Tapp](#Tapp)
+* [Site](#Site)
+* [Device](#Device)
+* [Parameters](#Parameters)
+* [Environment](#Environment)
+
+## <a name="User">chayns.env.user</a>
+Returns an object that contains information about the user. The data is available after chayns is ready. Make sure to use 'chayns.ready'.
+
+**Properties**
+* tobitAccessToken : string
+* facebookAccessToken : string
+* facebookId : string
+* id : int
+* name : string
+* personId : string
+* isAuthenticated : boolean
+* groups : object[]
+
+## <a name="Tapp">chayns.env.site.tapp</a>
+Returns an object that contains information about the current tapp. The data is available after chayns is ready. Make sure to use 'chayns.ready'.
+
+**Properties**
+* customUrl : string
+* id : int
+* internalName : string
+* isExclusiveView : boolean
+* isKioskMode : boolean
+* isSubTapp : boolean
+* showName : string
+* sortId : int
+
+## <a name="Site">chayns.env.site</a>
+Returns an object that contains information about the site. The data is available after chayns is ready. Make sure to use 'chayns.ready'.
+
+**Properties**
+* ccolor : string
+* colorMode : int
+* colorScheme : int
+* domain : string
+* facebookAppId : string
+* facebookPageId : int
+* id : string
+* isAdEnabled : boolean
+* isArEnabled : boolean
+* locationId : int
+* locationPersonId : string
+* tapp : tapp //see [chayns.env.tapp](#Tapp)
+* tapps : tapp[]
+* title : string
+* url : string
+* version : string
+
+## chayns.env.device
+Returns an object that contains information about the device. The data is only available on chayns apps after chayns is ready. Make sure to use 'chayns.ready'.
+
+**Properties**
+* languageId : int
+* imei : string
+* systemName : string
+* model : string
+* uid : string
+
+## <a name="Parameters">Parameters</a>
+Returns the parameters that were appended to the chayns environment. This returns an object containing different parameters of the chayns site and those you set manually.
+
+It is possbile to set chayns parameters by simply applying the value to a new chayns.env.parameters-property.
+
+```JavaScript
+chayns.dialog.alert('Parameters', JSON.stringify(chayns.env.parameters));
+```
+
+## <a name="Environment">Environment</a>
+This is a collection of funtions that will help you to identify the current system the tapp is running on. These functions return true in case of their statement is true. 
+
+**The following list shows you the functions that are currently available.**
+
+* chayns.env.isBrowser()
+* chayns.env.isChaynsWeb()
+* chayns.env.isChaynsWebDesktop()
+* chayns.env.isChaynsWebMobile()
+* chayns.env.isDesktop()
+* chayns.env.isMobile()
+* chayns.env.isApp()
+* chayns.env.isIOS()
+* chayns.env.isAndroid()
+* chayns.env.isTablet()
+* chayns.env.isWP() //Windowsphone
