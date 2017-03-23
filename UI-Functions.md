@@ -6,9 +6,9 @@ See the full list below.
 
 ### Table of Contents
 1. [Dialog](#dialog)
-2. ModeSwitch
-3. WaitCursor
-4. FloatingButton
+2. [ModeSwitch](#modeswitch)
+3. [WaitCursor](#waitcursor)
+4. [FloatingButton](#floatingbutton)
 
 ## <a name="Dialog">Dialog</a>
 The dialog functions offers you the opportunity to interact with the user as you can show five different customizable dialogs.
