@@ -2,11 +2,11 @@ This is a collection of media features.
 I.e. you can show image galleries with a lightbox function or you can make use of an image upload function.
 
 ### Table of Contents
-1. [Gallery](#Gallery)
+1. [Gallery](#gallery)
 2. [Images](#images)
 3. [Miscellaneous](#misc)
 
-## Gallery
+## <a name="gallery">Gallery</a>
 Creates and manages a gallery from image urls.
 
 **Supported Platforms**
