@@ -3,7 +3,7 @@ I.e. you can show image galleries with a lightbox function or you can make use o
 
 ### Table of Contents
 1. [Gallery](#Gallery)
-2. [Images](#Images)
+2. [Images](#images)
 3. [Miscellaneous](#misc)
 
 ## Gallery
