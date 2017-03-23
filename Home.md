@@ -18,7 +18,6 @@ In addition chayns provides a lot of functions and helpers. See the following ta
     * [Device](https://github.com/TobitSoftware/chayns-js/wiki/Environmental-Variables#Device)
     * [Parameters](https://github.com/TobitSoftware/chayns-js/wiki/Environmental-Variables#Parameters)
     * [Environment](https://github.com/TobitSoftware/chayns-js/wiki/Environmental-Variables#Environment)
-    * [Miscellaneous](https://github.com/TobitSoftware/chayns-js/wiki/Environmental-Variables#Miscellaneous)
 4. [Basic Functions](https://github.com/TobitSoftware/chayns-js/wiki/Basic-Functions)
     *   [chayns.login(parameters)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#login)
     *   [chayns.getUser(config)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#getUser)
