@@ -53,7 +53,8 @@ In case you want to use one of the templates we offer, you can skip the first tw
 The following templates are currently available. You can get more details inside the repositories.
 * [chayns-template-es6](https://github.com/TobitSoftware/chayns-template-es6)
 * [chayns-template-esnext-react](https://github.com/TobitSoftware/chayns-template-esnext-react)
-* [chayns-template-es6-react-alt](https://github.com/TobitSoftware/chayns-template-esnext-react-alt)
+* [chayns-template-esnext-react-alt](https://github.com/TobitSoftware/chayns-template-esnext-react-alt)
+* [chayns-template-es6-angular2](https://github.com/TobitSoftware/chayns-template-angular2)
 
 ### Step 1 - Create the index.html
 1. Create a new file called index and change it's file type to html
