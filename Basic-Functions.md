@@ -314,6 +314,11 @@ This function actively scans for NFC Cards. It gives a callback every interval t
 *   interval : int - Sets the interval for checking for NFC.
 *   vibrate : boolean - Set to true if the device should vibrate on change.
 
+**Result**
+
+*   connected : boolean - Is NFCcard connected to your device
+*   rfid : string - Rfid code with 14 digits
+
 <div class="highlight highlight-source-js">
 
 <pre><span class="pl-smi">chayns</span>.<span class="pl-en">startNfcDetection</span>(<span class="pl-k">function</span>(<span class="pl-smi">result</span>) {
