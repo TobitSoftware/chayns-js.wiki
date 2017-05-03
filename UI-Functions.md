@@ -145,6 +145,7 @@ Shows an input dialog. It gives you the opportunity to enter a text. If 'Yes' is
 * title : string - The title shown as a headline on top of the dialog.
 * message (optional) : string - The text shown below the title.
 * placeholderText (optional) : string - The placeholder shown in the dialogs input field.
+* text (optional) : string - a pre defined text in the dialogs input field instead of a placeholder 
 * buttons (optional) : object[] - An array that contains the buttons shown in the dialog. You need to pass two objects with the name (string: text, name of the button) and buttonType (int: buttonType, the return value of the button).
 
 **Result**
