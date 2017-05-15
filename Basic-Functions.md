@@ -5,6 +5,8 @@ To implement dynamic content or to use function like a login or native smartphon
 *   [chayns.login(parameters)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#login)
 *   [chayns.getUser(config)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#getUser)
 *   [chayns.getUacGroups(siteId, updateCache)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#getUacGroups)
+*   [chayns.startInteractionIdentification(config)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#startInteractionIdentification)
+*   [chayns.stopInteractionIdentification()](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#stopInteractionIdentification)
 *   [chayns.allowRefreshScroll()](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#allowRefreshScroll)
 *   [chayns.disallowRefreshScroll()](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#disallowRefreshScroll)
 *   [chayns.showTitleImage()](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#showTitleImage)
@@ -126,6 +128,41 @@ This method returns all custom UAC groups of a location in an array.
 </div>
 
 * * *
+
+### <a name="startInteractionIdentification">chayns.startInteractionIdentification(config)</a>
+Shows a progress bar that expires after a specified amount of time. It's timer resets on user interaction. After expiring, a callback will be executed.
+
+**Supported Platforms**
+* dface®
+
+**Parameter**
+* config : object - Containing the following parameters
+* duration : int - Time in ms. The duration until expiration.
+* delay : int - Time in ms. Delay of the callback.
+* callback : function - Will be called on expiration.
+* resetOnInteraction : boolean - Default true. If false the timer won't reset.
+* foregroundColor : string - Hex value of the color of the progress bar.
+* backgroundColor : string - Default "#000". Hex value.
+
+
+```JavaScript
+chayns.startInteractionIdentification({
+  duration: 10000,
+  foregroundColor: "#1abc9c",
+  callback: chayns.dialog.alert(null, 'The timer was resetted')
+});
+```
+
+***
+
+### <a name="stopInteractionIdentification">chayns.stopInteractionIdentification()</a>
+Hides and disables the progress bar activated using chayns.startInteractionIdentification().
+
+
+```JavaScript
+chayns.stopInteractionIdentification();
+```
+***
 
 ### [](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#chaynsallowrefreshscroll)<a name="user-content-allowRefreshScroll">chayns.allowRefreshScroll()</a>
 
