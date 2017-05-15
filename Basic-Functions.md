@@ -7,7 +7,6 @@ To implement dynamic content or to use function like a login or native smartphon
 *   [chayns.getUacGroups(siteId, updateCache)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#getUacGroups)
 *   [chayns.startInteractionIdentification(config)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#startInteractionIdentification)
 *   [chayns.stopInteractionIdentification()](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#stopInteractionIdentification)
-* [chayns.takeHiddenPicture
 *   [chayns.allowRefreshScroll()](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#allowRefreshScroll)
 *   [chayns.disallowRefreshScroll()](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#disallowRefreshScroll)
 *   [chayns.showTitleImage()](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#showTitleImage)
