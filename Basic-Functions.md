@@ -136,13 +136,13 @@ Shows a progress bar that expires after a specified amount of time. It's timer r
 * dface®
 
 **Parameter**
-* config : object - Containing the following parameters
+* config : object - Containing the following parameters.
 * duration : int - Time in ms. The duration until expiration.
-* delay : int - Time in ms. Delay of the callback.
+* delay (optional) : int - Time in ms. Delay of the callback.
 * callback : function - Will be called on expiration.
-* resetOnInteraction : boolean - Default true. If false the timer won't reset.
+* resetOnInteraction (optional) : boolean - Default true. If false the timer won't reset.
 * foregroundColor : string - Hex value of the color of the progress bar.
-* backgroundColor : string - Default "#000". Hex value.
+* backgroundColor (optional) : string - Default "#000". Hex value.
 
 
 ```JavaScript
