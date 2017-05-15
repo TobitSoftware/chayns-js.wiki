@@ -148,9 +148,10 @@ Shows a progress bar that expires after a specified amount of time. It's timer r
 
 ```JavaScript
 chayns.startInteractionIdentification({
-  duration: 10000,
-  foregroundColor: "#1abc9c",
-  callback: chayns.dialog.alert(null, 'The timer was resetted')
+  "duration": 10000,
+  "foregroundColor": "#1abc9c",
+  "backgroundColor": "#FFFFFF",
+  "callback": chayns.dialog.alert(null, 'The timer was resetted')
 });
 ```
 
