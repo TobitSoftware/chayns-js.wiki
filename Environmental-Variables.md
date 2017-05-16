@@ -66,7 +66,7 @@ Returns an object that contains information about the current app. Here you can 
 * version : string
 * uid : string
 
-## <a name="device">chayns.env.device</a>
+## <a name="Device">chayns.env.device</a>
 Returns an object that contains information about the device. The data is only available on chayns apps after chayns is ready. Make sure to use 'chayns.ready'.
 
 **Properties**
