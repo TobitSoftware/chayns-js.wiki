@@ -56,6 +56,15 @@ Returns an object that contains information about the site. The data is availabl
 * url : string
 * version : string
 
+## chayns.env.app
+Returns an object that contains information about the current app. Here you can specify if your app is running on a dface® device ( See on your chayns site: Settings/Equipment/Devices )
+* flavor : string //specifies if the current device is a dface device -> flavor='dface'.
+* languageId : int
+* model: string
+* name : string
+* version : string
+* uid : string
+
 ## chayns.env.device
 Returns an object that contains information about the device. The data is only available on chayns apps after chayns is ready. Make sure to use 'chayns.ready'.
 
