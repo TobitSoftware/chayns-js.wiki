@@ -133,7 +133,7 @@ This method returns all custom UAC groups of a location in an array.
 Shows a progress bar that expires after a specified amount of time. It's timer resets on user interaction. After expiring, a callback will be executed.
 
 **Supported Platforms**
-* dface®
+* [dface®](https://github.com/TobitSoftware/chayns-js/wiki/Environmental-Variables#App)
 * Android
 
 **Parameter**
