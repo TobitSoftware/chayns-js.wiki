@@ -41,9 +41,9 @@ These are the challenges facing the usage of iframes inside the pagemaker.
 2. The iframe got <b>no autogrow</b> functionality.
 3. The url parameters set if using the chayns® API <b>could break external contents</b> (e.g. facebook videos)
 
-## <a name="Widgets">Widgets</a>
+<!-- ## <a name="Widgets">Widgets</a>
 There is already a collection of ready-to-use tapps you can add by url.
 * Sharingbar<br>
     Social media bar to share your chayns® site directly to the platforms.
 * Google Navigator<br>
-    Simple navigator widget to direct your users and customers to the desired location. It offers a preview of the aimed map area.
+    Simple navigator widget to direct your users and customers to the desired location. It offers a preview of the aimed map area. -->
