@@ -33,7 +33,7 @@ The pagemaker iframes got some differences compared to casual tapps.
     Some chayns functions depending on the tappid may not be used. 
     You still can provide a fixed tappId using url parameters (see examples below).
 2. Smaller width than casual tapps (since it's inside the tapp)<br>
-    Keep in mind that the 'tapp'-class provides some padding. Remove the outer padding of the iframe for a proper design.
+    Keep in mind that the 'tapp'-class provides some distances to its surroundings. Remove the padding of the iframe for a proper design.
 3. Placeholder <br>
 4. Due to the missing tappId (in most cases, if not set by hand) there are some functions that may not be used. Here is an overview of these functions.
     * function 1-->
