@@ -5,6 +5,7 @@ The specific properties should be self-explaining. If you still got any question
 * [User](#User)
 * [Tapp](#Tapp)
 * [Site](#Site)
+* [App](#App)
 * [Device](#Device)
 * [Parameters](#Parameters)
 * [Environment](#Environment)
@@ -56,7 +57,7 @@ Returns an object that contains information about the site. The data is availabl
 * url : string
 * version : string
 
-## chayns.env.app
+## <a name="App">chayns.env.app</a>
 Returns an object that contains information about the current app. Here you can specify if your app is running on a dface® device ( See on your chayns site: Settings/Equipment/Devices )
 * flavor : string //specifies if the current device is a dface device -> flavor='dface'.
 * languageId : int
@@ -65,7 +66,7 @@ Returns an object that contains information about the current app. Here you can 
 * version : string
 * uid : string
 
-## chayns.env.device
+## <a name="device">chayns.env.device</a>
 Returns an object that contains information about the device. The data is only available on chayns apps after chayns is ready. Make sure to use 'chayns.ready'.
 
 **Properties**
