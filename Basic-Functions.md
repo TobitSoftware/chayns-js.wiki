@@ -160,6 +160,9 @@ chayns.startInteractionIdentification({
 ### <a name="stopInteractionIdentification">chayns.stopInteractionIdentification()</a>
 Hides and disables the progress bar activated using chayns.startInteractionIdentification().
 
+**Supported Platforms**
+* [dface®](https://github.com/TobitSoftware/chayns-js/wiki/Environmental-Variables#App)
+* Android
 
 ```JavaScript
 chayns.stopInteractionIdentification();
