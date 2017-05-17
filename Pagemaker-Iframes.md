@@ -6,7 +6,7 @@ This page will help you getting started with using iframes inside the chayns® P
 2. [Configuration](#Configuration)
 3. [Differences to normal Tapps](#Differences)
 4. [Pitfalls](#Pitfalls)
-<!--3. [Widgets](#Widgets)-->
+5. [Widgets](#Widgets)
 
 ## <a name="Explanation">Explanation</a>
 * **What are pagemaker iframes?**<br>
