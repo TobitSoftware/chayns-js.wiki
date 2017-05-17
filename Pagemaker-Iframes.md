@@ -43,7 +43,7 @@ These are the challenges facing the usage of iframes inside the pagemaker.
 
 <!-- ## <a name="Widgets">Widgets</a>
 There is already a collection of ready-to-use tapps you can add by url.
-* Sharingbar<br>
+* [Sharingbar](https://github.com/TobitSoftware/chayns-snippets/tree/master/PagemakerWidget/Sharingbar)<br>
     Social media bar to share your chayns® site directly to the platforms.
-* Google Navigator<br>
+* [Google Navigator](https://github.com/TobitSoftware/chayns-snippets/tree/master/PagemakerWidget/MapsNavigation)<br>
     Simple navigator widget to direct your users and customers to the desired location. It offers a preview of the aimed map area. -->
