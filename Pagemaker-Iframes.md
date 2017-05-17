@@ -41,9 +41,11 @@ These are the challenges facing the usage of iframes inside the pagemaker.
 2. The iframe got <b>no autogrow</b> functionality.
 3. The url parameters set if using the chayns® API <b>could break external contents</b> (e.g. facebook videos)
 
-## <a name="Samples">Widgets/Samples</a>
+## <a name="Widgets">Widgets/Samples</a>
 There is already a [collection](https://github.com/TobitSoftware/chayns-snippets/tree/master/PagemakerWidget) of ready-to-use samples you can add by url.
 * [Sharingbar](https://github.com/TobitSoftware/chayns-snippets/tree/master/PagemakerWidget/Sharingbar)<br>
     Social media bar to share your chayns® site directly to the platforms.
 * [Google Navigator](https://github.com/TobitSoftware/chayns-snippets/tree/master/PagemakerWidget/MapsNavigation)<br>
     Simple navigator widget to direct your users and customers to the desired location. It offers a preview of the aimed map area.
+* [Template](https://github.com/TobitSoftware/chayns-snippets/tree/master/PagemakerWidget/chayns-template-widget)<br>
+    If you want to build your very own widget, check out this template. It will help you setting up a project using the chayns api as a pagemaker widget.
