@@ -41,7 +41,7 @@ These are the challenges facing the usage of iframes inside the pagemaker.
 2. The iframe got <b>no autogrow</b> functionality.
 3. The url parameters set if using the chayns® API <b>could break external contents</b> (e.g. facebook videos)
 
-## <a name="Widgets">Widgets</a>
+## <a name="Samples">Widgets/Samples</a>
 There is already a collection of ready-to-use tapps you can add by url.
 * [Sharingbar](https://github.com/TobitSoftware/chayns-snippets/tree/master/PagemakerWidget/Sharingbar)<br>
     Social media bar to share your chayns® site directly to the platforms.
