@@ -1,4 +1,4 @@
-# Pagemaker Iframes
+# Pagemaker™ Iframes
 This page will help you getting started with using iframes inside the chayns® Pagemaker.
 
 ### Table of Contents
