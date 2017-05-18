@@ -399,13 +399,12 @@ This function activates the camera to scan a QR-Code. As result the QR-Code valu
 * cameraType (optional) : int - Define which camera to use. (0: default, 1: back, 2: front)
 * timeout (optional) : int - Timeout in seconds after which the QR scan will be canceled.
 
-<div class="highlight highlight-source-js">
-
-<pre><span class="pl-smi">chayns</span>.<span class="pl-en">scanQRCode</span>().<span class="pl-en">then</span>(<span class="pl-k">function</span>(<span class="pl-smi">result</span>) {
-  <span class="pl-smi">chayns</span>.<span class="pl-smi">dialog</span>.<span class="pl-c1">alert</span>(<span class="pl-c1">null</span>, result);
-});</pre>
-
-</div>
+```JavaScript
+//Use frontcamera(type: 1), cancel after 60 seconds
+chayns.scanQRCode(1, 60).then(function(result) {
+  chayns.dialog.alert(null, result);
+});
+```
 
 * * *
 
