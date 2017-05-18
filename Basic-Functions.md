@@ -392,9 +392,12 @@ This function stops the NFC detection
 This function activates the camera to scan a QR-Code. As result the QR-Code value will be returned in a promise.
 
 **Supported Platforms**
-
 *   Android
 *   iOS
+
+**Parameter**
+* cameraType (optional) : int - Define which camera to use. (0: default, 1: back, 2: front)
+* timeout (optional) : int - Timeout in seconds after which the QR scan will be canceled.
 
 <div class="highlight highlight-source-js">
 
@@ -411,8 +414,7 @@ This function activates the camera to scan a QR-Code. As result the QR-Code valu
 Creates a QR code from a string that, for example, contains an URL to your website. In the web version it returns the Url to the generated image and in the apps the result will be a base64 encoded string-image.
 
 **Parameter**
-
-*   text : string - The text to generate as qr code.
+* text : string - The text to generate as qr code.
 
 <div class="highlight highlight-source-js">
 
