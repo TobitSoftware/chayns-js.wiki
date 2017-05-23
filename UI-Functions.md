@@ -200,7 +200,8 @@ chayns.ui.modeSwitch.init({
   value: 0
  }, {
   name: 'Administrator',
-  value: 1
+  value: 1,
+  default: true //set as default selected
  }],
  callback: function(data) { 
   console.log(data);
