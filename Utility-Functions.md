@@ -92,7 +92,7 @@ These functions will support you in different situation but don't refer to the o
 * [chayns.utils.mod](#mod)
 * [chayns.utils.trim](#trim)
 * [chayns.utils.replacePlaceholder](#replacePlaceholder)
-* [chayns.utils.mixColor](#mixColro)
+* [chayns.utils.mixColor](#mixColor)
 
 ***
 
