@@ -606,7 +606,7 @@ Returns the base color of the current chayns color scheme.
 **Result**
 * Color : string - The calculated color code.
 
-````JavaScript
+```JavaScript
 console.log(chayns.getBaseColor('#12ff78', 0));
 ```
 
