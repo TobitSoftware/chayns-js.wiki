@@ -3,7 +3,7 @@ This page contains some utility functions that will help you checking parameter 
 ### Table of Contents
 1. [Check Types](#checkTypes)
 2. [Local Storage](#localStorage)
-3. [Miscellaneous](#misc)
+3. [Miscellaneous](#miscellaneous)
 
 ## <a name="checkTypes">Check Types</a>
 This is a list of functions that can specify whether a variable has the specified type or not. 
@@ -84,7 +84,7 @@ Clears the local storage (WARNING: ALL entries will be deleted!).
 chayns.utils.ls.removeAll()
 ```
 
-## <a name="misc">Miscellaneous</a>
+## <a name="miscellaneous">Miscellaneous</a>
 These functions will support you in different situation but don't refer to the other categories. Take a look at the table of contents to get an overview of the additional chayns functions.
 
 ### Table of Contents
