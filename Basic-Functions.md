@@ -28,6 +28,7 @@ To implement dynamic content or to use function like a login or native smartphon
 *   [chayns.getLocationBeacons(forceReload)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#getLocationBeacons)
 *   [chayns.getBeaconHistory(subNumber)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#getBeaconHistory)
 *   [chayns.share(config)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#share)
+* [chayns.getBaseColor(color, colorMode](#getBaseColor)
 *   [chayns.getAvailableSharingServices()](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#getAvailableSharingServices)
 *   [chayns.intercom.sendMessageToUser(userId, config)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#sendMessageToUser)
 *   [chayns.intercom.sendMessageToGroup(groupId, config)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#sendMessageToGroup)
@@ -594,6 +595,22 @@ Returns the history of visited beacons in an array. If subNumber is set, this me
 </div>
 
 * * *
+
+### <a name="getBaseColor">chayns.getBaseColor(color, colorMode)</a>
+Returns the base color of the current chayns color scheme.
+
+**Parameter**
+* color (optional) : string - Hex value. The color you want to get its chayns® base color of. (Default = current chayns color)
+* colorMode (optional) : int - Determines the color mode of which you want to get the color. (Default = 0)
+
+**Result**
+* Color : string - The calculated color code.
+
+````JavaScript
+console.log(chayns.getBaseColor('#12ff78', 0));
+```
+
+***
 
 ### [](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#chaynsshareconfig---snippet)<a name="user-content-share">chayns.share(config)</a> - [Snippet](https://github.com/TobitSoftware/chayns-snippets/blob/master/Frontend/ShareByEmail.md)
 
