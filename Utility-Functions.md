@@ -88,10 +88,11 @@ chayns.utils.ls.removeAll()
 These functions will support you in different situation but don't refer to the other categories. Take a look at the table of contents to get an overview of the additional chayns functions.
 
 ### Table of Contents
-* [chayns.getJwTPayload](#getJwtPayload)
-* [chayns.mod](#mod)
-* [chayns.trim](#trim)
-* [chayns.replacePlaceholder](#replacePlaceholder)
+* [chayns.utils.getJwTPayload](#getJwtPayload)
+* [chayns.utils.mod](#mod)
+* [chayns.utils.trim](#trim)
+* [chayns.utils.replacePlaceholder](#replacePlaceholder)
+* [chayns.utils.mixColor](#mixColro)
 
 ***
 
@@ -158,3 +159,23 @@ chayns.dialog.alert('Value', chayns.utils.replacePlaceholder('Hallo##name##', [{
  'value': chayns.env.user.name //the value to replace the placeholder with
 }]));
 ```
+
+***
+
+### <a name="mixColor">chayns.utils.mixColor(hex, hex, saturation)</a>
+This method mixes to color codes (hex values) and returns the result color with the given saturation.
+
+**Parameter**
+* color1 : string - Hex value.
+* color2 : string - Hex value.
+* saturation : int - Saturation of the returned color.
+
+**Result**
+* color : string - Hex value. 
+
+```JavaScript
+console.log(
+  chayns.utils.mixColor('#789eee', '#abceee', 75)
+);
+```
+
