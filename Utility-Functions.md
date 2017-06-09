@@ -8,7 +8,8 @@ This page contains some utility functions that will help you checking parameter 
 ## <a name="checkTypes">Check Types</a>
 This is a list of functions that can specify whether a variable has the specified type or not. 
 
-* chayns.utils.isHex(parameter, boolean) //second parameter determines if shorthand hexadecimals are allowed
+* chayns.utils.isHex(parameter, boolean) 
+  //second parameter determines if shorthand hexadecimals are allowed
 * chayns.utils.isArray(parameter)
 * chayns.utils.isBLEAdress(parameter)
 * chayns.utils.isPresent(parameter)
