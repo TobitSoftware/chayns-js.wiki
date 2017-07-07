@@ -146,7 +146,7 @@ Shows an input dialog. It gives you the opportunity to enter a text. If 'Yes' is
 * message (optional) : string - The text shown below the title.
 * placeholderText (optional) : string - The placeholder shown in the dialogs input field.
 * text (optional) : string - a pre defined text in the dialogs input field instead of a placeholder 
-* buttons (optional) : object[] - An array that contains the buttons shown in the dialog. You need to pass two objects with the name (string: text, name of the button) and buttonType (int: buttonType, the return value of the button).
+* buttons (optional) : object[] - An array that contains the buttons shown in the dialog. You need to pass two objects with the name (string: text -> name of the button) and buttonType (int: buttonType -> the return value of the button).
 
 **Result**
 * buttonType : int - Values: Yes(1), No(0), Abort(-1)
@@ -156,7 +156,14 @@ Shows an input dialog. It gives you the opportunity to enter a text. If 'Yes' is
 chayns.dialog.input({
  title: 'Questioning',
  message: 'You may also comment this.',
- placeholderText: 'Enter your text here'
+ placeholderText: 'Enter your text here',
+ buttons: [{
+     text: 'Yes',
+     buttonType: 1
+ },{
+     text: 'No',
+     buttonType: 0
+ }]
 }).then(function (data) {
  console.log(data);
 });
