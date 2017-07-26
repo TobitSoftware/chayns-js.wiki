@@ -44,7 +44,10 @@ Registers the Tapp with the given config. This function and all parameters are o
 * autoResize (optional) : boolean - Disables auto resizing for the tapp. Default: false.
 
 ## Introduction
-If you want to start working with chayns, there a just a few steps to go so your project is ready.
+If you want to start working with chayns, there a just a few steps to go so your tapp project is ready.
+
+**Requirements**
+* chayns environment (chayns®site, chayns®app or [ChaynsWebLight](https://github.com/TobitSoftware/chayns-web-light))
 
 This [introduction project](http://developers.chayns.net/JSGettingStarted) will implement a simple [personfinder](https://github.com/TobitSoftware/chayns-css/wiki/Form-Elements#person-finder), which will let you search for users that have logged in to your chayns site (you need to be logged in to use the search input).
 In addition an alert dialog will pop up displaying the name of the current logged in user, to show you how to access the user object and how to use one of the ui functions as an example.
