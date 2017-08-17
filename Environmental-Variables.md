@@ -51,7 +51,7 @@ Returns an object that contains information about the site. The data is availabl
 * isArEnabled : boolean
 * locationId : int
 * locationPersonId : string
-* tapp : tapp //see [chayns.env.tapp](#Tapp)
+* tapp : tapp //see [chayns.env.site.tapp](#Tapp)
 * tapps : tapp[]
 * title : string
 * url : string
