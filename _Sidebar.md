@@ -19,7 +19,7 @@
 7. [Media Functions](https://github.com/TobitSoftware/chayns-js/wiki/Media-Functions)
     1. [Gallery](https://github.com/TobitSoftware/chayns-js/wiki/Media-Variables#Gallery)
     2. [Image](https://github.com/TobitSoftware/chayns-js/wiki/Media-Variables#Gallery)
-    3. [Miscellaneous](https://github.com/TobitSoftware/chayns-js/wiki/Media-Variables#Miscellaneous)
+    3. [Miscellaneous](https://github.com/TobitSoftware/chayns-js/wiki/Media-Functions#misc)
 8. [Utility Functions](https://github.com/TobitSoftware/chayns-js/wiki/Utility-Functions)
     1. [Checking Types](https://github.com/TobitSoftware/chayns-js/wiki/Utility-Functions#Check)
     2. [Local Storage](https://github.com/TobitSoftware/chayns-js/wiki/Utility-Functions#LocalStorage)
