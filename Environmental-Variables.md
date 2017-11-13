@@ -90,14 +90,14 @@ This is a collection of funtions that will help you to identify the current syst
 
 **The following list shows you the functions that are currently available.**
 
-* chayns.env.isBrowser()
-* chayns.env.isChaynsWeb()
-* chayns.env.isChaynsWebDesktop()
-* chayns.env.isChaynsWebMobile()
-* chayns.env.isDesktop()
-* chayns.env.isMobile()
-* chayns.env.isApp()
-* chayns.env.isIOS()
-* chayns.env.isAndroid()
-* chayns.env.isTablet()
-* chayns.env.isWP() //Windowsphone
+* chayns.env.isBrowser
+* chayns.env.isChaynsWeb
+* chayns.env.isChaynsWebDesktop
+* chayns.env.isChaynsWebMobile
+* chayns.env.isDesktop
+* chayns.env.isMobile
+* chayns.env.isApp
+* chayns.env.isIOS
+* chayns.env.isAndroid
+* chayns.env.isTablet
+* chayns.env.isWP //Windowsphone
