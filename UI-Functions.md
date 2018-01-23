@@ -63,6 +63,14 @@ chayns.dialog.confirm('Confirm Dialog', 'This is a statement to confirm or to de
     console.log(data);
   });
 ```
+```JavaScript
+chayns.dialog.confirm('Confirm Dialog', 'This is a statement to confirm or to deny.', [
+  {text: 'sample 1', buttonType:1},
+  {text: 'sample 2', buttonType:0}])
+  .then(function (data) {
+    console.log(data);
+  });
+```
 
 ***
 
