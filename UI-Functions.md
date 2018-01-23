@@ -52,7 +52,7 @@ Shows a confirm dialog. You can agree or disagree to this dialog. In the apps th
 **Parameter**
 * title : string - The title shown as a headline on top of the dialog.
 * message (optional) : string - The text shown below the title.
-* buttons (optional) : object[] - An array that contains the buttons shown in the dialog. You need to pass two objects with the name (string: text, name of the button) and buttonType (int: buttonType, the return value of the button).
+* buttons (optional) : object[] - An array that contains the buttons shown in the dialog. You need to pass two objects with the name (string: text, name of the button) and buttonType (int: buttonType, the return value of the button - Values: -1, 0, 1).
 
 **Result**
 * buttonType : int - Values: Yes(1), No(0), Cancel(-1)
