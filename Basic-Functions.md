@@ -57,7 +57,7 @@ To implement dynamic content or to use function like a login or native smartphon
 
 ### [](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#chaynsloginparameters---snippet)<a name="user-content-login">chayns.login(parameters)</a> - [Snippet](https://github.com/TobitSoftware/chayns-snippets/blob/master/Frontend/Login.md)
 
-This method will show a login dialog where the user has the opportunity to log in. After a successful login, the tapp will perform a relaod.
+This method will show a login dialog where the user has the opportunity to log in. After a successful login, the tapp will perform a reload by default. Check our snippet for a solution without reloading. 
 
 **Parameter**
 
