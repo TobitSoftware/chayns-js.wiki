@@ -85,8 +85,7 @@ Shows a date-picker-dialog. The type of dialog can be changed to date, time and 
 * maxDate (optional) : date - The highest date that can be picked.
 
 **Result**
-* time : timestamp - The selected date given in seconds since 1970.
-* buttonType (mobile only) : int - Values: Yes(1), No(0), Cancel(-1)
+* time : timestamp - The selected date given in seconds since 1970 (in apps: -1 if cancelled).
 
 ```JavaScript
 var preSelect = new Date(2016, 0, 14, 0, 0, 0);
