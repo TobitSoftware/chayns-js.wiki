@@ -4,9 +4,11 @@ The specific properties should be self-explaining. If you still got any question
 ### Table of Contents
 * [User](#User)
 * [Tapp](#Tapp)
+* [Tapp parent](#TappParent)
 * [Site](#Site)
 * [App](#App)
 * [Device](#Device)
+* [Browser](#Browser)
 * [Parameters](#Parameters)
 * [Environment](#Environment)
 
@@ -31,16 +33,24 @@ Returns an object that contains information about the current tapp. The data is 
 * id : int
 * internalName : string
 * isExclusiveView : boolean
+* isHiddenFromMenu : boolean
 * isKioskMode : boolean
 * isSubTapp : boolean
 * showName : string
 * sortId : int
+* parent : parent //see [chayns.env.site.tapp.parent](#TappParent)
+
+## <a name="TappParent">chayns.env.site.tapp.parent (only pagemaker iframes)</a>
+Returns an object that contains information about the parent tapp. The data is available after chayns is ready. Make sure to use 'chayns.ready'.
+
+**Properties**
+* id: int
 
 ## <a name="Site">chayns.env.site</a>
 Returns an object that contains information about the site. The data is available after chayns is ready. Make sure to use 'chayns.ready'.
 
 **Properties**
-* ccolor : string
+* color : string
 * colorMode : int
 * colorScheme : int
 * domain : string
@@ -60,6 +70,7 @@ Returns an object that contains information about the site. The data is availabl
 ## <a name="App">chayns.env.app</a>
 Returns an object that contains information about the current app. Here you can specify if your app is running on a dface® device ( See on your chayns site: Settings/Equipment/Devices )
 * flavor : string //specifies if the current device is a dface device -> flavor='dface'.
+* fontScale : int
 * languageId : int
 * model: string
 * name : string
@@ -76,6 +87,13 @@ Returns an object that contains information about the device. The data is only a
 * model : string
 * uid : string
 
+## <a name="Browser">chayns.env.browser</a>
+Returns an object that contains information about the browser. The data is only available after chayns is ready. Make sure to use 'chayns.ready'.
+
+**Properties**
+* name : string
+* version : string
+
 ## <a name="Parameters">Parameters</a>
 Returns the parameters that were appended to the chayns environment. This returns an object containing different parameters of the chayns site and those you set manually.
 
@@ -86,18 +104,34 @@ chayns.dialog.alert('Parameters', JSON.stringify(chayns.env.parameters));
 ```
 
 ## <a name="Environment">Environment</a>
-This is a collection of funtions that will help you to identify the current system the tapp is running on. These functions return true in case of their statement is true. 
+This is a collection of funtions that will help you to identify the current system the tapp is running on.
 
-**The following list shows you the functions that are currently available.**
+**The following lists showing you the functions that are currently available.**
+
+These functions return true in case of their statement is true:
 
 * chayns.env.isBrowser
 * chayns.env.isChaynsWeb
 * chayns.env.isChaynsWebDesktop
+* chayns.env.isChaynsWebLight
 * chayns.env.isChaynsWebMobile
 * chayns.env.isDesktop
+* chayns.env.isInFacebookFrame
+* chayns.env.isInFrame
 * chayns.env.isMobile
 * chayns.env.isApp
 * chayns.env.isIOS
 * chayns.env.isAndroid
 * chayns.env.isTablet
+* chayns.env.isWidget
 * chayns.env.isWP //Windowsphone
+
+These functions return an integer:
+
+* chayns.env.apiVersion
+* chayns.env.appVersion
+
+These functions return a string:
+
+* chayns.env.language
+* chayns.env.os

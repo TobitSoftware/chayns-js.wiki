@@ -28,7 +28,8 @@ To implement dynamic content or to use function like a login or native smartphon
 *   [chayns.getLocationBeacons(forceReload)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#getLocationBeacons)
 *   [chayns.getBeaconHistory(subNumber)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#getBeaconHistory)
 *   [chayns.share(config)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#share)
-* [chayns.getBaseColor(color, colorMode](#getBaseColor)
+*   [chayns.getBaseColor(color, colorMode](#getBaseColor)
+*   [chayns.getSchemeColor(saturation, color](#getSchemeColor)
 *   [chayns.getAvailableSharingServices()](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#getAvailableSharingServices)
 *   [chayns.intercom.sendMessageToUser(userId, config)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#sendMessageToUser)
 *   [chayns.intercom.sendMessageToGroup(groupId, config)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#sendMessageToGroup)
@@ -597,7 +598,7 @@ Returns the history of visited beacons in an array. If subNumber is set, this me
 * * *
 
 ### <a name="getBaseColor">chayns.getBaseColor(color, colorMode)</a>
-Returns the base color of the current chayns color scheme.
+Returns the background color of the current chayns color scheme.
 
 **Parameter**
 * color (optional) : string - Hex value. The color you want to get its chayns® base color of. (Default = current chayns color)
@@ -608,6 +609,22 @@ Returns the base color of the current chayns color scheme.
 
 ```JavaScript
 console.log(chayns.getBaseColor('#12ff78', 0));
+```
+
+***
+
+### <a name="getSchemeColor">chayns.getSchemeColor()</a>
+Returns the color of the current chayns color scheme.
+
+**Parameter**
+* saturation (optional) : int - The saturation in which you want to get the color. (Default = current chayns color)
+* color (optional) : int/string - The color you want to get its chayns® base color of. Hex value or color scheme number (1-19). (Default = current chayns color)
+
+**Result**
+* Color : string - The calculated color code.
+
+```JavaScript
+console.log(chayns.getSchemeColor(10, 5));
 ```
 
 ***
@@ -975,10 +992,11 @@ This method allows you to scroll vertically to a specific position in a tapp.
 **Parameter**
 
 *   position : int - Y-position to scroll to
+*   duration : int - duration how long the scrolling should take
 
 <div class="highlight highlight-source-js">
 
-<pre><span class="pl-smi">chayns</span>.<span class="pl-en">scrollToY</span>(<span class="pl-c1">200</span>);</pre>
+<pre><span class="pl-smi">chayns</span>.<span class="pl-en">scrollToY</span>(<span class="pl-c1">200</span>,<span class="pl-c1">200</span>);</pre>
 
 </div>
 

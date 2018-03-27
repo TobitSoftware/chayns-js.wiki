@@ -29,9 +29,8 @@ There are three options to configure for the iframe
 
 ## <a name="Differences">Differences</a>
 The pagemaker iframes got some differences compared to casual tapps. 
-1. Pagemaker Iframes got no tappId <br>
-    Some chayns functions depending on the tappid may not be used. 
-    You still can provide a fixed tappId using url parameters (see examples below).
+1. Pagemaker Iframes got the tappid another way <br>
+    You can get the tappid instead of chayns.env.site.tapp.id with chayns.env.site.tapp.parent.id.
 2. Smaller width than casual tapps (since it's inside the tapp)<br>
     Keep in mind that the 'tapp'-class provides some distances to its surroundings. Remove the padding of the iframe for a proper design.
 
