@@ -940,7 +940,6 @@ This method lets a snmartphone vibrate for the given time.
 **Supported Platforms**
 
 *   Android
-*   iOS
 
 **Parameter**
 
