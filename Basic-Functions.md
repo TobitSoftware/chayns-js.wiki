@@ -940,10 +940,11 @@ This method lets a snmartphone vibrate for the given time.
 **Supported Platforms**
 
 *   Android
+*   iOs
 
 **Parameter**
 
-*   ms : int[] - Vibration duration in ms. Default is 150ms. If you provide more than one value, the device will stop vibrating for a moment before each interval.
+*   ms : int[] - Vibration duration in ms. Default is 150ms. If you provide more than one value, the device will stop vibrating for a moment before each interval. Vibration duration is only supported on Android.
 
 <div class="highlight highlight-source-js">
 
