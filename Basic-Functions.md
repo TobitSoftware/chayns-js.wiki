@@ -28,8 +28,9 @@ To implement dynamic content or to use function like a login or native smartphon
 *   [chayns.getLocationBeacons(forceReload)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#getLocationBeacons)
 *   [chayns.getBeaconHistory(subNumber)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#getBeaconHistory)
 *   [chayns.share(config)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#share)
-*   [chayns.getBaseColor(color, colorMode](#getBaseColor)
-*   [chayns.getSchemeColor(saturation, color](#getSchemeColor)
+*   [chayns.getBaseColor(color, colorMode)](#getBaseColor)
+*   [chayns.getSchemeColor(saturation, color)](#getSchemeColor)
+*   [chayns.getWindowMetrics()](#getWindowMetrics)
 *   [chayns.getAvailableSharingServices()](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#getAvailableSharingServices)
 *   [chayns.intercom.sendMessageToUser(userId, config)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#sendMessageToUser)
 *   [chayns.intercom.sendMessageToGroup(groupId, config)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#sendMessageToGroup)
@@ -625,6 +626,20 @@ Returns the color of the current chayns color scheme.
 
 ```JavaScript
 console.log(chayns.getSchemeColor(10, 5));
+```
+***
+
+### <a name="getWindowMetrics">chayns.getWindowMetrics()</a>
+Returns the window metrics.
+
+**Result**
+* height: int - the heigth
+* scrollTop: int - height to scroll to top
+* windowHeight: int - full height of the window
+* pageYOffset: int - the y offset of the page
+
+```JavaScript
+chayns.getWindowMetrics().then(function(data){console.log(data)})
 ```
 
 ***
