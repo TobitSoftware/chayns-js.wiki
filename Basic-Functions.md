@@ -632,6 +632,10 @@ console.log(chayns.getSchemeColor(10, 5));
 ### <a name="getWindowMetrics">chayns.getWindowMetrics()</a>
 Returns the window metrics.
 
+**Supported Platforms**
+
+*   ChaynsWeb
+
 **Result**
 * height: int - the heigth
 * scrollTop: int - height to scroll to top
