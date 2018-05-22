@@ -39,6 +39,7 @@ Returns an object that contains information about the current tapp. The data is 
 * showName : string
 * sortId : int
 * parent : parent //see [chayns.env.site.tapp.parent](#TappParent)
+* userGroupIds : array
 
 ## <a name="TappParent">chayns.env.site.tapp.parent (only pagemaker iframes)</a>
 Returns an object that contains information about the parent tapp. The data is available after chayns is ready. Make sure to use 'chayns.ready'.
