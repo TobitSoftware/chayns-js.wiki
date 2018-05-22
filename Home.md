@@ -21,6 +21,7 @@ In addition chayns provides a lot of functions and helpers. See the following ta
     * [Environment](https://github.com/TobitSoftware/chayns-js/wiki/Environmental-Variables#Environment)
 5. [Basic Functions](https://github.com/TobitSoftware/chayns-js/wiki/Basic-Functions)
     *   [chayns.login(parameters)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#login)
+    *   [chayns.setAccessTokenChange(silentLogin, callback)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#setAccessTokenChange)
     *   [chayns.getUser(config)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#getUser)
     *   [chayns.getUacGroups(siteId, updateCache)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#getUacGroups)
     *   [chayns.allowRefreshScroll()](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#allowRefreshScroll)
