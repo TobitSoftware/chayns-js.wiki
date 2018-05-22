@@ -3,6 +3,7 @@ To implement dynamic content or to use function like a login or native smartphon
 ### Table of Contents
 
 *   [chayns.login(parameters)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#login)
+*   [chayns.setAccessTokenChange(silentLogin, callback)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#login)
 *   [chayns.getUser(config)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#getUser)
 *   [chayns.getUacGroups(siteId, updateCache)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#getUacGroups)
 *   [chayns.startInteractionIdentification(config)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#startInteractionIdentification)
@@ -70,6 +71,23 @@ This method will show a login dialog where the user has the opportunity to log i
 <pre><span class="pl-smi">chayns</span>.<span class="pl-en">login</span>([<span class="pl-s"><span class="pl-pds">"</span>parameter=append<span class="pl-pds">"</span></span>]);</pre>
 
 </div>
+
+* * *
+
+### [](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#chaynssetAccessTokenChange---snippet)<a name="user-content-setAccessTokenChange">chayns.setAccessTokenChange(silentLogin, callback)</a> - [Snippet](https://github.com/TobitSoftware/chayns-snippets/blob/master/Frontend/Login.md)
+
+This method will prevent reloading and sets a callback after a login. Check our snippet for a solution without reloading. 
+
+**Parameter**
+
+*   silentLogin: bool - Defines if the page will be reloaded after a successful login.
+*   callback: function - The function which will be called after a successful login.
+
+```javascript
+  chayns.setAccessTokenChange(true, function() {   
+    console.log('login successful');        
+  });
+```
 
 * * *
 
