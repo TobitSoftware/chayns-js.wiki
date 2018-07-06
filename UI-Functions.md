@@ -76,7 +76,7 @@ chayns.dialog.confirm('Confirm Dialog', 'This is a statement to confirm or to de
 ***
 
 ### <a name="date">chayns.dialog.date(config)</a>
-Shows a date-picker-dialog. The type of dialog can be changed to date, time and date-time.
+Shows a date-picker-dialog. The type of dialog can be changed to DATE, TIME and DATE_TIME.
 
 **Parameter**
 * config : object - An object that contains the following parameters.
