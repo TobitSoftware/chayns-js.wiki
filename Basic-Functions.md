@@ -2,8 +2,10 @@ To implement dynamic content or to use function like a login or native smartphon
 
 ### Table of Contents
 
-*   [chayns.login(parameters)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#login)
-*   [chayns.setAccessTokenChange(silentLogin, callback)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#login)
+*   [chayns.login(parameters)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#chaynsloginparameters---snippet)
+*   [chayns.setAccessTokenChange(silentLogin, callback)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#chaynssetAccessTokenChange--snippet)
+*   [chayns.logout(logoutType)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#chaynslogout)
+*   [chayns.setAdminSwitchCallback(callback)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#chaynssetadminswitchcallback)
 *   [chayns.getUser(config)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#getUser)
 *   [chayns.getUacGroups(siteId, updateCache)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#getUacGroups)
 *   [chayns.startInteractionIdentification(config)](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#startInteractionIdentification)
@@ -86,6 +88,39 @@ This method will prevent reloading and sets a callback after a login. Check our 
 ```javascript
   chayns.setAccessTokenChange(true, function() {   
     console.log('login successful');        
+  });
+```
+
+* * *
+
+### [](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#chaynslogout)<a name="user-content-logout">chayns.logout(logoutType)</a>
+
+This method will prevent reloading and sets a callback after switching the admin mode. 
+
+**Parameter**
+
+*   logoutType : int - The type to logout. chayns.logoutType contains the different formats and it specific values.
+
+```javascript
+  chayns.logout(chayns.logoutType.FORCE);
+```
+
+* * *
+### [](https://github.com/TobitSoftware/chayns-js/wiki/basic-functions#chaynssetadminswitchcallback)<a name="user-content-setAdminSwitchCallback">chayns.setAdminSwitchCallback(callback)</a>
+
+This method will prevent reloading and sets a callback after switching the admin mode. 
+
+**Parameter**
+
+*   callback : object - Has to contain one of the following parameters.
+
+**callback parameter**
+
+*   mode : int - The id of the new mode.
+
+```javascript
+  chayns.setAdminSwitchCallback(function(data) {   
+    console.log('mode switched', data);        
   });
 ```
 
