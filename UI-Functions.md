@@ -9,7 +9,8 @@ See the full list below.
 2. [ModeSwitch](#modeswitch)
 3. [WaitCursor](#waitcursor)
 4. [FloatingButton](#floatingbutton)
-4. [Overlay](#overlay)
+5. [Overlay](#overlay)
+6. [Temporary Design Settings](#tempDesignSettings)
 
 ## <a name="dialog">Dialog</a>
 The dialog functions offers you the opportunity to interact with the user as you can show five different customizable dialogs.
@@ -84,6 +85,7 @@ Shows a date-picker-dialog. The type of dialog can be changed to DATE, TIME and 
 * preselect (optional) : date - The date that is preselected when the dialog shows up.
 * minDate (optional) : date - The lowest date that can be picked.
 * maxDate (optional) : date - The highest date that can be picked.
+* minuteInterval (optional) : int - Steps for minute select. Valid steps are 1,2,3,4,5,6,10,15,20 and 30.
 
 **Result**
 * time : timestamp - The selected date given in seconds since 1970 (in apps: -1 if cancelled).
@@ -92,11 +94,13 @@ Shows a date-picker-dialog. The type of dialog can be changed to DATE, TIME and 
 var preSelect = new Date(2016, 0, 14, 0, 0, 0);
 var minDate = new Date(2016, 0, 1, 0, 0, 0);
 var maxDate = new Date(2020, 0, 1, 0, 0, 0);
+var minuteInterval = 1;
 chayns.dialog.date({
- 'dateType': chayns.dialog.dateType.DATE,
+ 'dateType': chayns.dialog.dateType.DATE_TIME,
  'preSelect': preSelect,
  'minDate': minDate,
- 'maxDate': maxDate
+ 'maxDate': maxDate,
+ 'minuteInterval': 1
 }).then(function (data) {
  console.log(data);
 });
@@ -390,4 +394,28 @@ Hides the overlay.
 
 ```JavaScript
 chayns.hideOverlay('3s');
+```
+
+## <a name="tempDesignSettings">Temporary design settings</a>
+Function to change temporary some design settings on your chayns site.
+You can change the titleImage, visibility, site icon, background color and an overlay for your titleImage.
+
+**Supported Platforms**
+* Android
+* iOS
+* ChaynsWeb
+
+### <a name="setTemporaryDesignSettings">chayns.setTemporaryDesignSettings()</a>
+Hides the overlay.
+
+**Parameter**
+* property : string - Property to be change.
+* value : string or boolean - value which the property is to be changed.
+
+```JavaScript
+chayns.setTemporaryDesignSettings('titleImageVisability', false);
+chayns.setTemporaryDesignSettings('titleImageUrl', '//images.tobit.com/locations/153008/38dd6dc9-b6b3-4d96-baaf-0bd66a96cc46.png');
+chayns.setTemporaryDesignSettings('locationIcon', 'https://chayns.tobit.com/storage/60038-22141/Images/icon-72.png');
+chayns.setTemporaryDesignSettings('imageOverlay', 'https://images.tobit.com/locations/1/Tapps/247353_Parallax.png?_=1527161393');
+chayns.setTemporaryDesignSettings('backgroundColor', '#ff0000');
 ```
