@@ -198,6 +198,7 @@ Enables pull down to refresh, if disabled using chayns.disallowRefreshScroll().
 
 *   Android
 *   iOS
+*   myChaynsApp
 
 <div class="highlight highlight-source-js">
 
@@ -215,6 +216,7 @@ Disables pull down to refresh. Re-enable it using chayns.allowRefreshScroll().
 
 *   Android
 *   iOS
+*   myChaynsApp
 
 <div class="highlight highlight-source-js">
 
@@ -327,6 +329,7 @@ Sets a callback function, that will be called when a NFC device or card is getti
 **Supported Platforms**
 
 *   Android
+*   myChaynsApp
 
 **Parameter**
 
@@ -354,6 +357,7 @@ Removes the callback for NFC.
 **Supported Platforms**
 
 *   Android
+*   myChaynsApp
 
 <div class="highlight highlight-source-js">
 
@@ -370,6 +374,7 @@ This function actively scans for NFC Cards. It gives a callback every interval t
 **Supported Platforms**
 
 *   Android
+*   myChaynsApp
 
 **Parameter**
 
@@ -399,6 +404,7 @@ This function stops the NFC detection
 **Supported Platforms**
 
 *   Android
+*   myChaynsApp
 
 <div class="highlight highlight-source-js">
 
@@ -415,6 +421,7 @@ This function activates the camera to scan a QR-Code. As result the QR-Code valu
 **Supported Platforms**
 *   Android
 *   iOS
+*   myChaynsApp
 
 **Parameter**
 * cameraType (optional) : int - Define which camera to use. (0: default, 1: back, 2: front)
@@ -454,6 +461,7 @@ Shows a QR code that represents the user account. In the web version the user wi
 
 *   Android
 *   iOS
+*   myChaynsApp
 
 <div class="highlight highlight-source-js">
 
@@ -653,6 +661,8 @@ Returns the window metrics.
 **Supported Platforms**
 
 *   ChaynsWeb
+*   Android
+*   iOS
 
 **Result**
 * height: int - the heigth

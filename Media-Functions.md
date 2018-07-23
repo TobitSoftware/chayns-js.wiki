@@ -160,6 +160,7 @@ This method allows you to save an appointment to the smarthpone calendar.
 **Supported Platforms**
 * Android
 * iOS
+* myChaynsApp
 
 **Parameter**
 * name : string - The name of the appointment
