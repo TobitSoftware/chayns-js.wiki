@@ -24,6 +24,7 @@ Returns an object that contains information about the user. The data is availabl
 * personId : string
 * isAuthenticated : boolean
 * groups : object[]
+* adminMode : boolean
 
 ## <a name="Tapp">chayns.env.site.tapp</a>
 Returns an object that contains information about the current tapp. The data is available after chayns is ready. Make sure to use 'chayns.ready'.
@@ -120,6 +121,7 @@ These functions return true in case of their statement is true:
 * chayns.env.isInFacebookFrame
 * chayns.env.isInFrame
 * chayns.env.isMobile
+* chayns.env.isMyChaynsApp
 * chayns.env.isApp
 * chayns.env.isIOS
 * chayns.env.isAndroid
