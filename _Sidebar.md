@@ -16,6 +16,8 @@
     2. [ModeSwitch](https://github.com/TobitSoftware/chayns-js/wiki/UI-Functions#ModeSwitch)
     3. [WaitCursor](https://github.com/TobitSoftware/chayns-js/wiki/UI-Functions#WaitCursor)
     4. [FloatingButton](https://github.com/TobitSoftware/chayns-js/wiki/UI-Functions#FloatingButton)
+    5. [Overlay](https://github.com/TobitSoftware/chayns-js/wiki/UI-Functions#overlay)
+    6. [Temporary Design Settings](https://github.com/TobitSoftware/chayns-js/wiki/UI-Functions#tempDesignSettings)
 7. [Media Functions](https://github.com/TobitSoftware/chayns-js/wiki/Media-Functions)
     1. [Gallery](https://github.com/TobitSoftware/chayns-js/wiki/Media-Functions#gallery)
     2. [Image](https://github.com/TobitSoftware/chayns-js/wiki/Media-Functions#images)
