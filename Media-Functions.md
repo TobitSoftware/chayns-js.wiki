@@ -51,7 +51,7 @@ chayns.ui.gallery.setUrls('MyGallery', ['myImage.jpg']);
 
 ***
 
-### <a name="getUrls">chayns.ui.galery.getUrls(id)</a>
+### <a name="getUrls">chayns.ui.gallery.getUrls(id)</a>
 This method returns an array containing all urls of the gallery (only works if the gallery was created using JavaScript).
 
 **Parameter**
