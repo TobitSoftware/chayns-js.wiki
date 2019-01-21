@@ -95,6 +95,7 @@ Returns an object that contains information about the browser. The data is only 
 **Properties**
 * name : string
 * version : string
+* supportsWebP : bool
 
 ## <a name="Parameters">Parameters</a>
 Returns the parameters that were appended to the chayns environment. This returns an object containing different parameters of the chayns site and those you set manually.
