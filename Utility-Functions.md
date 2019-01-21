@@ -93,6 +93,7 @@ These functions will support you in different situation but don't refer to the o
 * [chayns.utils.trim](#trim)
 * [chayns.utils.replacePlaceholder](#replacePlaceholder)
 * [chayns.utils.mixColor](#mixColor)
+* [chayns.utils.getScaledImageUrl](#imgUrl)
 
 ***
 
@@ -176,6 +177,26 @@ This method mixes to color codes (hex values) and returns the result color with 
 ```JavaScript
 console.log(
   chayns.utils.mixColor('#789eee', '#abceee', 75)
+);
+```
+
+***
+
+### <a name="imgUrl">chayns.utils.getScaledImageUrl(url, height, width, preventWebP)</a>
+This method generates optimized image URLs for tsimg.space and tsimg.cloud image URLs.
+
+**Parameter**
+* url : string - Image URL.
+* height : int - Height the image should have.
+* width : int - Width the image should have.
+* preventWebP : bool - Prevent webP usage.
+
+**Result**
+* url : string - Scaled/optimized URL. 
+
+```JavaScript
+console.log(
+  chayns.utils.getScaledImageUrl("https://tsimg.cloud/59140-09519/487ed957cce6f7c0cc5fa770a4d3c359ec71d0ac.jpg",200, 200)
 );
 ```
 
