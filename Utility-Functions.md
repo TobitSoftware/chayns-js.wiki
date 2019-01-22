@@ -187,9 +187,9 @@ This method generates optimized image URLs for tsimg.space and tsimg.cloud image
 
 **Parameter**
 * url : string - Image URL.
-* height : int - Height the image should have.
-* width : int - Width the image should have.
-* preventWebP : bool - Prevent webP usage.
+* height (optional) : int - Height the image should have. If set to null or 0, the height won't be set.
+* width (optional) : int - Width the image should have. If set to null or 0, the width won't be set.
+* preventWebP (optional) : bool - Prevent webP usage.
 
 **Result**
 * url : string - Scaled/optimized URL. 
