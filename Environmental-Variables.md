@@ -70,7 +70,7 @@ Returns an object that contains information about the site. The data is availabl
 * version : string
 
 ## <a name="App">chayns.env.app</a>
-Returns an object that contains information about the current app. Here you can specify if your app is running on a dface® device ( See on your chayns site: Settings/Equipment/Devices )
+Returns an object that contains information about the current app. Here you can specify if your app is running on a dface device ( See on your chayns site: Settings/Equipment/Devices )
 * flavor : string //specifies if the current device is a dface device -> flavor='dface'.
 * fontScale : int
 * languageId : int
@@ -88,6 +88,8 @@ Returns an object that contains information about the device. The data is only a
 * systemName : string
 * model : string
 * uid : string
+* minLogLevel: int
+* dFaceVersion: int
 
 ## <a name="Browser">chayns.env.browser</a>
 Returns an object that contains information about the browser. The data is only available after chayns is ready. Make sure to use 'chayns.ready'.

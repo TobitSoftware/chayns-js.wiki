@@ -40,7 +40,7 @@ The localStorage stores data into the cache of a browser. The data will not be d
 
 ***
 
-### chayns.utils.ls.set(key, value)
+### chayns.storage.set(key, value)
 Assignes the value to the key and saves it into the local storage.
 
 **Parameter**
@@ -48,54 +48,38 @@ Assignes the value to the key and saves it into the local storage.
 * value : string - The value you want to store.
 
 ```JavaScript
-chayns.utils.ls.set('myKey', 'myValue');
+chayns.storage.set('myKey', 'myValue');
 ```
 
 ***
 
-### chayns.utils.ls.get(key)
+### chayns.storage.get(key)
 Retrieves the value that is assigned to the key.
 
 **Parameter**
 * key : string - The key of the entry you want to receive.
 
 ```JavaScript
-chayns.dialog.alert('', chayns.utils.ls.get('myKey'));
+chayns.dialog.alert('', chayns.storage.get('myKey'));
 ```
 
 ***
 
-### chayns.utils.ls.remove(key)
+### chayns.storage.remove(key)
 Removes the value from the local storage.
 
 **Parameter**
 * key : string - The key of the entry you want to remove.
 
 ```JavaScript
-chayns.utils.ls.remove('myKey')
+chayns.storage.remove('myKey')
 ```
 
 *** 
 
-### chayns.utils.ls.removeAll()
-Clears the local storage (WARNING: ALL entries will be deleted!).
-
-```JavaScript
-chayns.utils.ls.removeAll()
-```
-
 ## <a name="miscellaneous">Miscellaneous</a>
 These functions will support you in different situation but don't refer to the other categories. Take a look at the table of contents to get an overview of the additional chayns functions.
 
-### Table of Contents
-* [chayns.utils.getJwTPayload](#getJwtPayload)
-* [chayns.utils.mod](#mod)
-* [chayns.utils.trim](#trim)
-* [chayns.utils.replacePlaceholder](#replacePlaceholder)
-* [chayns.utils.mixColor](#mixColor)
-* [chayns.utils.getScaledImageUrl](#imgUrl)
-
-***
 
 ### <a name="getJwtPayload">chayns.utils.getJwtPayload(tobitAccessToken)</a>
 Returns the Payload of a tobit accesstoken.
@@ -119,52 +103,26 @@ console.log(chayns.utils.getJwtPayload(chayns.env.user.tobitAccessToken));
 
 ***
 
-### <a name="mod">chayns.utils.mod(number, modulo)
-Gets the modulo of a number.
+### <a name="getColor">chayns.utils.colors.get(saturation, hex)</a>
+This method mixes the site color with a color code (hex value, optional) and returns the result color with the given saturation.
 
 **Parameter**
-* number : int - An integral.
-* modulo : int - The modulo must be smaller than the number.
-
-```JavaScript
-chayns.dialog.alert('', chayns.utils.mod(28, 5));
-```
-
-*** 
-
-### <a name="trim">chayns.utils.trim(text)</a>
-Deletes unused spaces before and after the text.
-
-**Parameter**
-* text : string - The text that should be formatted.
+* saturation : int - Saturation of the returned color.
+* color : string - Hex value.
 
 **Result**
-* trimmedText : string - The text that got trimmed.
+* color : string - Hex value. 
 
 ```JavaScript
-chayns.dialog.alert('Value', chayns.utils.trim('    Hello World   '))
+console.log(
+  chayns.utils.mixColor('#789eee', '#abceee', 75)
+);
 ```
 
 ***
 
-### <a name="replacePlaceholder">chayns.utils.replacePlaceholder(text, replacements)</a>
-Replaces placeholder in a text.
-
-**Parameter**
-* text : string - Text with placeholders
-* parameters : object[] - List of key value pair to replace the placeholders. See the example for more information.
-
-```JavaScript
-chayns.dialog.alert('Value', chayns.utils.replacePlaceholder('Hallo##name##', [{
- 'key': 'name', //the key to replace in the string
- 'value': chayns.env.user.name //the value to replace the placeholder with
-}]));
-```
-
-***
-
-### <a name="mixColor">chayns.utils.mixColor(hex, hex, saturation)</a>
-This method mixes to color codes (hex values) and returns the result color with the given saturation.
+### <a name="mixColor">chayns.utils.colors.mix(hex, hex, saturation)</a>
+This method mixes two color codes (hex values) and returns the result color with the given saturation.
 
 **Parameter**
 * color1 : string - Hex value.

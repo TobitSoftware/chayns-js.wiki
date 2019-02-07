@@ -6,11 +6,9 @@ See the full list below.
 
 ### Table of Contents
 1. [Dialog](#dialog)
-2. [ModeSwitch](#modeswitch)
-3. [WaitCursor](#waitcursor)
-4. [FloatingButton](#floatingbutton)
-5. [Overlay](#overlay)
-6. [Temporary Design Settings](#tempDesignSettings)
+2. [WaitCursor](#waitcursor)
+3. [FloatingButton](#floatingbutton)
+4. [Overlay](#overlay)
 
 ## <a name="dialog">Dialog</a>
 The dialog functions offers you the opportunity to interact with the user as you can show five different customizable dialogs.
@@ -41,9 +39,7 @@ Shows an alert dialog with an 'ok-button'. Its promise returns the value 1, when
 
 ```JavaScript
 chayns.dialog.alert('Alert Dialog', 'This is an alert dialog')
-  .then(function (data) { 
-    console.log(data) 
-  });
+  .then(console.log);
 ```
 
 ***
@@ -61,17 +57,13 @@ Shows a confirm dialog. You can agree or disagree to this dialog. In the apps th
 
 ```JavaScript
 chayns.dialog.confirm('Confirm Dialog', 'This is a statement to confirm or to deny.')
-  .then(function (data) {
-    console.log(data);
-  });
+  .then(console.log);
 ```
 ```JavaScript
 chayns.dialog.confirm('Confirm Dialog', 'This is a statement to confirm or to deny.', [
   {text: 'sample 1', buttonType:1},
   {text: 'sample 2', buttonType:0}])
-  .then(function (data) {
-    console.log(data);
-  });
+  .then(console.log);
 ```
 
 ***
@@ -101,9 +93,7 @@ chayns.dialog.date({
  'minDate': minDate,
  'maxDate': maxDate,
  'minuteInterval': 1
-}).then(function (data) {
- console.log(data);
-});
+}).then(console.log);
 ```
 
 ***
@@ -142,9 +132,7 @@ chayns.dialog.select({
  }, {
   name: 'Item 4'
  }]
-}).then(function resolved(data) {
- console.log(data);
-});
+}).then(console.log);
 ```
 
 ***
@@ -176,120 +164,7 @@ chayns.dialog.input({
      text: 'No',
      buttonType: 0
  }]
-}).then(function (data) {
- console.log(data);
-});
-```
-
-## <a name="modeSwitch">ModeSwitch</a>
-The ModeSwitch is used to manage the users permissions and the different views of a Tapp. <br>
-A mode is defined like this: { name: string, default: boolean, value: int }. Name is the shown name of the mode, default is used to set an active mode by default, the value can be used for identifying modes in the callback.
-
-**Supported Platforms**
-* Android
-* iOS
-* ChaynsWeb
-
-**Table of Contents**
-* <a href="#init">init</a>
-* <a href="#addItem">addItem</a>
-* <a href="#removeItem">removeItem</a>
-* <a href="#changeMode">changeMode</a>
-* <a href="#remove">remove</a>
-* <a href="#add">add</a>
-
-***
-
-### <a name="init">chayns.ui.modeSwitch.init(config)</a>
-The initialization of the ModeSwitch. It will be shown at the top of the tapp.
-
-**Parameter**
-* config : object - Contains the following parameters.
-* items : object[] - This items are build up like described in the intro. They define the different modes.
-* callback : function - This method will be called everytime the mode changes. The selected items have to be handed over to this callback.
-* headline (optional) : string - Set an individual headline.
-* preventclose (optional) : boolean - Prevents that the ModeSwitch closes itself after switching modes.
-
-**Result**
-* item : object - The item you selected.
-
-```JavaScript
-chayns.ui.modeSwitch.init({
- items: [{
-  id: 0,
-  name: chayns.env.user.name, //setting the username as a modes name 
-  value: 0
- }, {
-  id: 1,
-  name: 'Administrator',
-  value: 1,
-  default: true //set as default selected
- }],
- callback: function(data) { 
-  console.log(data);
- }
-});
-```
-
-*** 
-
-### <a name="addItem">chayns.ui.modeSwitch.addItem(item, index)</a>
-This method allows you to add modes to the ModeSwitch. If you dont set a index, the new mode will be listed last.
-
-**Parameter**
-* item : object - The mode you want to add
-* index (optional) : int - If set, the new mode will be inserted to this position between the existing modes
-
-```JavaScript
-chayns.ui.modeSwitch.addItem({id: 2, name: 'addItem-test', value: 10}, 1);
-```
-
-*** 
-
-### <a name="removeItem">chayns.ui.modeSwitch.removeItem(id)</a>
-This method allows you to remove a mode from the ModeSwitch by its id.
-
-**Parameter**
-* id : int - The id of the mode you want to remove
-
-```JavaScript
-chayns.ui.modeSwitch.removeItem(0);
-```
-
-*** 
-
-### <a name="changeMode">chayns.ui.modeSwitch.changeMode(item or index)</a>
-This method allows you to manually change the mode. You have to set as parameter either a new mode or the index of an existing mode.
-
-**Parameter**
-* item (optional) : object - The mode you want to add and switch to
-* index (optional) : int - The index of the mode you want to switch to
-
-```JavaScript
-chayns.ui.modeSwitch.changeMode(1);
-//or 
-chayns.ui.modeSwitch.changeMode({
-  name: 'ChangeToThis',
-  value: 13
-});
-```
-
-*** 
-
-### <a name="remove">chayns.ui.modeSwitch.remove()</a>
-This method allows you to hide the ModeSwitch. Use the add function to show it.
-
-```JavaScript
-chayns.ui.modeSwitch.remove()
-```
-
-*** 
-
-### <a name="add">chayns.ui.modeSwitch.add()</a>
-This method allows you to show the ModeSwitch, if you used modeSwitch.remove before.
-
-```JavaScript
-chayns.ui.modeSwitch.add()
+}).then(console.log);
 ```
 
 ## <a name="waitcursor">WaitCursor</a>
@@ -347,9 +222,9 @@ Shows or updates the floating button.
 ```JavaScript
 chayns.showFloatingButton({
   'color': '#225252',
-  'icon': 'fa-plus',
+  'icon': 'ts-tobit',
   'position': chayns.floatingButtonPosition.CENTER
-}, function() {
+}, () => {
   chayns.dialog.alert('', 'FloatingButton pressed');
 });
 ```
@@ -394,28 +269,4 @@ Hides the overlay.
 
 ```JavaScript
 chayns.hideOverlay('3s');
-```
-
-## <a name="tempDesignSettings">Temporary design settings</a>
-Function to change temporary some design settings on your chayns site.
-You can change the titleImage, visibility, site icon, background color and an overlay for your titleImage.
-
-**Supported Platforms**
-* Android
-* iOS
-* ChaynsWeb
-
-### <a name="setTemporaryDesignSettings">chayns.setTemporaryDesignSettings()</a>
-Hides the overlay.
-
-**Parameter**
-* property : string - Property to be change.
-* value : string or boolean - value which the property is to be changed.
-
-```JavaScript
-chayns.setTemporaryDesignSettings('titleImageVisability', false);
-chayns.setTemporaryDesignSettings('titleImageUrl', '//images.tobit.com/locations/153008/38dd6dc9-b6b3-4d96-baaf-0bd66a96cc46.png');
-chayns.setTemporaryDesignSettings('locationIcon', 'https://chayns.tobit.com/storage/60038-22141/Images/icon-72.png');
-chayns.setTemporaryDesignSettings('imageOverlay', 'https://images.tobit.com/locations/1/Tapps/247353_Parallax.png?_=1527161393');
-chayns.setTemporaryDesignSettings('backgroundColor', '#ff0000');
 ```
