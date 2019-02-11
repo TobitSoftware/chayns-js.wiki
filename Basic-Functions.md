@@ -114,7 +114,7 @@ This method will prevent reloading and adds a callback to the queue of functions
 
 * * *
 
-### <a name="removeAccessTokenChangeListener">chayns.addAccessTokenChangeListener(callback)</a>
+### <a name="removeAccessTokenChangeListener">chayns.removeAccessTokenChangeListener(callback)</a>
 
 This method will remove a callback from the queue of function which will be called after a login or logout.
 
@@ -123,7 +123,7 @@ This method will remove a callback from the queue of function which will be call
 *   callback: function - The function which will be removed from the queue.
 
 ```javascript
-  chayns.addAccessTokenChangeListener(console.log);
+  chayns.removeAccessTokenChangeListener(console.log);
 ```
 
 * * *
