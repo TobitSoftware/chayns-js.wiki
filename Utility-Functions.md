@@ -40,7 +40,7 @@ The localStorage stores data into the cache of a browser. The data will not be d
 
 ***
 
-### chayns.storage.set(key, value)
+### chayns.utils.ls.set(key, value)
 Assignes the value to the key and saves it into the local storage.
 
 **Parameter**
@@ -48,31 +48,31 @@ Assignes the value to the key and saves it into the local storage.
 * value : string - The value you want to store.
 
 ```JavaScript
-chayns.storage.set('myKey', 'myValue');
+chayns.utils.ls.set('myKey', 'myValue');
 ```
 
 ***
 
-### chayns.storage.get(key)
+### chayns.utils.ls.get(key)
 Retrieves the value that is assigned to the key.
 
 **Parameter**
 * key : string - The key of the entry you want to receive.
 
 ```JavaScript
-chayns.dialog.alert('', chayns.storage.get('myKey'));
+chayns.dialog.alert('', chayns.utils.ls.get('myKey'));
 ```
 
 ***
 
-### chayns.storage.remove(key)
+### chayns.utils.ls.remove(key)
 Removes the value from the local storage.
 
 **Parameter**
 * key : string - The key of the entry you want to remove.
 
 ```JavaScript
-chayns.storage.remove('myKey')
+chayns.utils.ls.remove('myKey')
 ```
 
 *** 
