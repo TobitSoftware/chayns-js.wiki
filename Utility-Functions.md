@@ -115,7 +115,7 @@ This method mixes the site color with a color code (hex value, optional) and ret
 
 ```JavaScript
 console.log(
-  chayns.utils.mixColor('#789eee', '#abceee', 75)
+  chayns.utils.colors.get(50, '#abceee');
 );
 ```
 
@@ -134,7 +134,7 @@ This method mixes two color codes (hex values) and returns the result color with
 
 ```JavaScript
 console.log(
-  chayns.utils.mixColor('#789eee', '#abceee', 75)
+  chayns.utils.colors.mix('#789eee', '#abceee', 75)
 );
 ```
 
