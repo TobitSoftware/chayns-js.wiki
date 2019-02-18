@@ -35,7 +35,6 @@ Returns an object that contains information about the current tapp. The data is 
 * internalName : string
 * isExclusiveView : boolean
 * isHiddenFromMenu : boolean
-* isKioskMode : boolean
 * isSubTapp : boolean
 * showName : string
 * sortId : int
