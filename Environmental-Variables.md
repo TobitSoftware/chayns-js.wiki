@@ -89,6 +89,7 @@ Returns an object that contains information about the device. The data is only a
 * uid : string
 * minLogLevel: int
 * dFaceVersion: int
+* deviceAccessToken: string
 
 ## <a name="Browser">chayns.env.browser</a>
 Returns an object that contains information about the browser. The data is only available after chayns is ready. Make sure to use 'chayns.ready'.
