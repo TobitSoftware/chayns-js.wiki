@@ -111,9 +111,9 @@ chayns.dialog.alert('Parameters', JSON.stringify(chayns.env.parameters));
 ## <a name="Environment">Environment</a>
 This is a collection of funtions that will help you to identify the current system the tapp is running on.
 
-**The following lists showing you the functions that are currently available.**
+**The following lists showing you the properties that are currently available, grouped by data type.**
 
-These functions return true in case of their statement is true:
+Boolean:
 
 * chayns.env.isBrowser
 * chayns.env.isChaynsWeb
@@ -132,12 +132,13 @@ These functions return true in case of their statement is true:
 * chayns.env.isWidget
 * chayns.env.isWP //Windowsphone
 
-These functions return an integer:
+Integer:
 
 * chayns.env.apiVersion
-* chayns.env.appVersion
+* chayns.env.appVersion (set in native apps)
+* chayns.env.myChaynsAppVersion (set at locations in mychaynsApp)
 
-These functions return a string:
+String:
 
 * chayns.env.language
 * chayns.env.os
