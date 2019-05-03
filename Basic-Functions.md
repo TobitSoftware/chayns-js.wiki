@@ -37,6 +37,8 @@ To implement dynamic content or to use function like a login or native smartphon
 *   [chayns.openUrlInBrowser(url)](#openUrlInBrowser)
 
 *   [chayns.getGeoLocation()](#getGeoLocation)
+*   [chayns.addGeoLocationListener(callback)](#addGeoLocationListener)
+*   [chayns.removeGeoLocationListener(callback)](#removeGeoLocationListener)
 
 *   [chayns.getAvailableSharingServices()](#getAvailableSharingServices)
 *   [chayns.share(config)](#share)
@@ -490,7 +492,7 @@ chayns.openUrlInBrowser('https://tobit.software/');
 
 ### <a name="getGeoLocation">chayns.getGeoLocation()</a>
 
-This method determines your location. If you want to track a route, just execute the function in intervals.
+This method determines your location. If you want to track a route, use addGeoLocationListener.
 
 **Result**
 
@@ -502,6 +504,18 @@ chayns.getGeoLocation().then(function(result) {
   chayns.dialog.alert(null, JSON.stringify(result));
 });
 ````
+
+* * *
+
+### <a name="addGeoLocationListener">chayns.addGeoLocationListener(callback)</a>
+
+This adds a listener to determine your location.
+
+* * *
+
+### <a name="removeGeoLocationListener">chayns.removeGeoLocationListener(callback)</a>
+
+This removes a listener to determine your location.
 
 * * *
 
