@@ -26,7 +26,7 @@ To implement dynamic content or to use function like a login or native smartphon
 *   [chayns.removeNfcListener(callback)](#removeNfcListener)
 
 *   [chayns.scanQRCode()](#scanQRCode)
-*   [chayns.cancelScanQRCode()()](#cancelScanQRCode)
+*   [chayns.cancelScanQrCode()()](#cancelScanQrCode)
 *   [chayns.createQRCode(text)](#createQRCode)
 
 *   [chayns.navigateBack()](#navigateBack)
@@ -389,12 +389,12 @@ chayns.scanQRCode(1, 60).then(function(result) {
 
 * * *
 
-### <a name="cancelScanQRCode">chayns.cancelScanQRCode()</a>
+### <a name="cancelScanQrCode">chayns.cancelScanQrCode()</a>
 
 This function cancels the QR code scanning.
 
 ```JavaScript
-chayns.cancelScanQRCode();
+chayns.cancelScanQrCode();
 ```
 
 * * *
