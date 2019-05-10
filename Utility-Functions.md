@@ -138,6 +138,22 @@ console.log(
 );
 ```
 
+### <a name="getColorFromPalette">chayns.utils.colors.getColorFromPalette(colorId)</a>
+This method returns the requested chayns color.
+
+**Parameter**
+* colorId : string - Name of the color (e.g. 100, text, primary, green-2...)
+
+**Result**
+* color : string - Hex value. 
+
+```JavaScript
+console.log(
+  chayns.utils.colors.getColorFromPalette('305'),
+  chayns.utils.colors.getColorFromPalette('headline')
+);
+```
+
 ***
 
 ### <a name="imgUrl">chayns.utils.getScaledImageUrl(url, height, width, preventWebP)</a>
