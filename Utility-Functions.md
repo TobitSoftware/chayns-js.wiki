@@ -138,6 +138,8 @@ console.log(
 );
 ```
 
+***
+
 ### <a name="getColorFromPalette">chayns.utils.colors.getColorFromPalette(colorId)</a>
 This method returns the requested chayns color.
 
