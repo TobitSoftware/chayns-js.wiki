@@ -6,6 +6,7 @@ To implement dynamic content or to use function like a login or native smartphon
 *   [chayns.logout(logoutType)](#logout)
 *   [chayns.addAccessTokenChangeListener(callback)](#addAccessTokenChangeListener)
 *   [chayns.removeAccessTokenChangeListener(callback)](#removeAccessTokenChangeListener)
+*   [chayns.refreshAccessToken()](#refreshAccessToken)
 
 *   [chayns.activateAdminMode(callback)](#activateAdminMode)
 *   [chayns.deactivateAdminMode(callback)](#deactivateAdminMode)
@@ -127,6 +128,12 @@ This method will remove a callback from the queue of function which will be call
 ```javascript
   chayns.removeAccessTokenChangeListener(console.log);
 ```
+
+* * *
+
+### <a name="refreshAccessToken">chayns.refreshAccessToken()</a>
+
+This method will refresh the access token.
 
 * * *
 
