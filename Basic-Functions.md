@@ -552,7 +552,7 @@ chayns.getWindowMetrics().then(console.log)
 
 ### <a name="addWindowMetrics">chayns.addWindowMetricsListener(callback, startCall)</a>
 
-This adds a listener to get the actual height of the tapp. Set startCall to get the callback called directly.
+This adds a listener to get the actual height of the tapp. Set startCall to get the callback function called directly.
 
 **Supported Platforms**
 
@@ -564,7 +564,7 @@ This adds a listener to get the actual height of the tapp. Set startCall to get 
 * int - the heigth
 
 ```javascript
-chayns.addWindowMetricsListener(console.log,true);
+chayns.addWindowMetricsListener(console.log, true);
 ```
 
 ***
