@@ -57,6 +57,8 @@ To implement dynamic content or to use function like a login or native smartphon
 *   [chayns.vibrate(pattern)](#vibrate)
 
 *   [chayns.getWindowMetrics()](#getWindowMetrics)
+*   [chayns.addWindowMetricsListener(callback, startCall)](#addWindowMetrics)
+*   [chayns.removeWindowMetricsListener(callback)](#removeWindowMetrics)
 *   [chayns.setHeight(config)](#setHeight)
 *   [chayns.scrollToY(position)](#scrollToY)
 *   [chayns.addScrollListener(callback, throttle)](#addScrollListener)
@@ -544,6 +546,41 @@ Returns the window metrics.
 
 ```javascript
 chayns.getWindowMetrics().then(console.log)
+```
+
+* * *
+
+### <a name="addWindowMetrics">chayns.addWindowMetricsListener(callback, startCall)</a>
+
+This adds a listener to get the actual height of the tapp. Set startCall to get the callback called directly.
+
+**Supported Platforms**
+
+*   ChaynsWeb
+*   Android
+*   iOS
+
+**Result**
+* int - the heigth
+
+```javascript
+chayns.addWindowMetricsListener(console.log,true);
+```
+
+***
+
+### <a name="removeWindowMetrics">chayns.removeWindowMetricsListener(callback)</a>
+
+This removes a listener added using addWindowMetricsListener().
+
+**Supported Platforms**
+
+*   ChaynsWeb
+*   Android
+*   iOS
+
+```javascript
+chayns.removeWindowMetricsListener(console.log);
 ```
 
 ***
