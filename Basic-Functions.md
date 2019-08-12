@@ -290,7 +290,7 @@ chayns.removeOnActivateListener(console.log);
 
 * * *
 
-###<a name="addNetworkChangeListener">chayns.addNetworkChangeListener(callback)</a>
+### <a name="addNetworkChangeListener">chayns.addNetworkChangeListener(callback)</a>
 
 This method allows you to watch the current network type and especially whether the user is connected to the internet.
 
@@ -314,7 +314,7 @@ chayns.addNetworkChangeListener(console.log);
 
 * * *
 
-###<a name="removeNetworkChangeListener">chayns.removeNetworkChangeListener(callback)</a>
+### <a name="removeNetworkChangeListener">chayns.removeNetworkChangeListener(callback)</a>
 
 This method removes a callback from the networkChangeListener queue.
 
