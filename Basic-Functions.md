@@ -787,7 +787,7 @@ chayns.removeSubTapp({
 
 ### <a name="vibrate">chayns.vibrate(pattern)</a>
 
-This method lets a snmartphone vibrate for the given time.
+This method lets a smartphone vibrate for the given time.
 
 **Supported Platforms**
 
