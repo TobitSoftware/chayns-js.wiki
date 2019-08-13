@@ -1,5 +1,3 @@
-# UI Functions
-
 This is a collection of UI features, which are especially interesting if you want to interact with your user.<br>
 I.e. you can show WaitCursors while requesting data or dialogs for displaying some data.<br>
 See the full list below.
