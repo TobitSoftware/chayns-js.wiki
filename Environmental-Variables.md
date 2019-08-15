@@ -21,6 +21,8 @@ Returns an object that contains information about the user. The data is availabl
 * facebookId : string
 * id : int
 * name : string
+* firstName : string
+* lastName : string
 * personId : string
 * isAuthenticated : boolean
 * groups : object[]
@@ -67,6 +69,7 @@ Returns an object that contains information about the site. The data is availabl
 * title : string
 * url : string
 * version : string
+* environment : string
 
 ## <a name="App">chayns.env.app</a>
 Returns an object that contains information about the current app. Here you can specify if your app is running on a dface device ( See on your chayns site: Settings/Equipment/Devices )

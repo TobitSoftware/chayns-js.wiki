@@ -225,6 +225,7 @@ Enables pull down to refresh, if disabled using chayns.disallowRefreshScroll().
 *   Android
 *   iOS
 *   myChaynsApp
+*   chaynsWebMobile
 
 ```javascript
 chayns.allowRefreshScroll();
@@ -241,6 +242,7 @@ Disables pull down to refresh.
 *   Android
 *   iOS
 *   myChaynsApp
+*   chaynsWebMobile
 
 ```javascript
 chayns.disallowRefreshScroll();
