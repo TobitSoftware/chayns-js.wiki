@@ -348,6 +348,7 @@ Config:
 | buttons       | The buttons the user could interact with                                                                | array                               | defaultDateButtons          | false    |
 | minDate       | The smallest possible value which the user could select                                                 | date \| timestamp(in seconds)       | 0                           | false    |
 | maxDate       | The biggest possible value which the user could select                                                  | date \| timestamp(in seconds)       | NULL                        | false    |
+| minuteInterval | The user can only dial e.g. every 10th minute instead of every minute.                                 | number                              | 1                           | false    |
 | preselected   | The dates which should be preselected                                                                   | array of date \| timestamp(in seconds) | \[new Date().getTime()/1000\] | true|
 | multiselect   | The user could select different dates. Multiple Times are not supported                                 | bool                                | false                       | false    |
 | disabledDates | This array defines dates which the user could not select                                                | arras of date \| timestamp(in seconds) | NULL                     | false    |
@@ -437,7 +438,7 @@ Config:
 | Property      | Description                                       | Type   | Default | Required |
 |---------------|---------------------------------------------------|--------|---------|----------|
 | url           | The url of the site shown in the iFrame           | string | NULL    | true     |
-| input         | Data that will be given in the iFrame at onload   | object | NULL    | false    |
+| input         | Data that will be given in the iFrame at onload. You can find it in ``chayns.env.dialogInput``. | object | NULL    | false    |
 | seamless      | Removes padding and margin                        | bool   | false   | false    |
 | transparent   | Makes the dialog transparent                      | bool   | false   | false    |
 | waitCursor    | Shows an waitCursor while the site is loading     | bool   | false   | false    |
@@ -471,8 +472,6 @@ The communication functions are also available in the tapp to communicate with t
 
 **Note:** There's a queue to prevent that you miss some data.
 
-**Note:** The input given at the dialog opening call in the tapp will be send as first message.
-   
 #### Set button result
 
 - chayns.dialog.setResult(result, register)
