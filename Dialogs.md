@@ -140,6 +140,7 @@ Config:
 | regex           | Regex for validation                             | string | NULL                | false    |
 | formatter       | Function to format the input (type has to be set)| func   | NULL                | false    |
 | pattern         | Pattern set to the input. Can be used to get another keyboard on iOS \*. | string | NULL | false    |
+| disableButtonTypes | ButtonTypes to disable with regex               | array of number | all buttonTypes > 0 | false    |
 
 \* if ``type`` is set to ``chayns.dialog.inputTypes.NUMBER``, the pattern ```"[0-9]*"``` makes an number-only keyboard.
 
@@ -442,6 +443,8 @@ Config:
 | seamless      | Removes padding and margin                        | bool   | false   | false    |
 | transparent   | Makes the dialog transparent                      | bool   | false   | false    |
 | waitCursor    | Shows an waitCursor while the site is loading     | bool   | false   | false    |
+| maxHeight     | max-height for dialog content                     | string | NULL    | false    |
+| width         | width for dialog content in px                    | number | NULL    | false    |
 
 If you want to write your own dialog-tapp, you need to load the dialog-chayns-js instead of the [chayns-js](https://github.com/TobitSoftware/chayns-js).
 
