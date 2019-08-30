@@ -331,6 +331,7 @@ A timestamp in seconds as number. **Attention:** The value is different on iOS, 
 
 This dialog allows the user to select a date, a time or both.
 This call accepts only the config parameter, which is an object.
+You can call this dialog using ``chayns.dialog.advancedDate``.
 
 This date dialog will return on each platform the same values. This is a big advantage of this call and there are some more features like:
 * multiselect
