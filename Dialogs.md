@@ -298,7 +298,7 @@ Config:
 | buttons     | The buttons the user could interact with                | array                      | defaultDateButtons           | false    |
 | minDate     | The smallest possible value which the user could select | date \| timestamp(in seconds) | 0                         | false    |
 | maxDate     | The biggest possible value which the user could select  | date \| timestamp(in seconds) | NULL                      | false    |
-| preselected | The date which should be preselected                    | date \| timestamp(in seconds) | new Date().getTime()/1000 | true     |
+| preSelect | The date which should be preselected                    | date \| timestamp(in seconds) | new Date().getTime()/1000 | true     |
 | dateType    | The type of the dateDialog                              | number                     |  chayns.dialog.dateType.DATE | false    |
 
 DateType:
