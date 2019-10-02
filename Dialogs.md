@@ -357,7 +357,7 @@ Config:
 | textBlocks    | This Blocks could be used in DATE_TIME Dialog to be displayed between  the calendar and the time select | array of objects                    | NULL                        | false    |
 | yearSelect    | Allows to select a year with an extra menu                                                              | bool                                | false                       | false    |
 | monthSelect   | Allows to select a month with an extra menu                                                             | bool                                | false                       | false    |
-| interval      | Allows to select an interval. Can only be used with date or datetime dialogs without multiselect        | bool                                | false                       | false    |
+| interval      | Allows to select an interval. Can't be used with multiselect                                               | bool                                | false                       | false    |
 | minInterval   | The min-interval the user has to select in minutes                                                      | number                              | null                        | false    |
 | maxInterval   | The max-interval the user has to select in minutes                                                      | number                              | null                        | false    |
 | disabledIntervals | Allows to disable intervals                                                                         | array of interval objects           | null                        | false    |
