@@ -186,6 +186,7 @@ Config:
 | quickfind   | Adds a search bar above the list. Fulltextsearch on item.name                           | bool   | false   | false    |
 | type        | Defines the type of selectList                                                          | number | 0       | false    |
 | preventCloseOnClick | Prevents Closing on item click if multiselect is disabled                       | bool   | false   | false    |
+| buttons | This Array contains an optional list of individual chayns buttons                      | array | NULL | false    |
 
 Types:
 
