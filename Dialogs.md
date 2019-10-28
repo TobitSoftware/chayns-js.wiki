@@ -353,6 +353,7 @@ Config:
 | maxDate       | The biggest possible value which the user could select                                                  | date \| timestamp(in seconds)       | NULL                        | false    |
 | minuteInterval | The user can only dial e.g. every 10th minute instead of every minute.                                 | number                              | 1                           | false    |
 | preselected   | The dates which should be preselected                                                                   | array of date \| timestamp(in seconds) | \[new Date().getTime()/1000\] | true|
+| preSelect     | The date which should be preselected | date \| timestamp(in seconds) | new Date().getTime()/1000 | false
 | multiselect   | The user could select different dates. Multiple Times are not supported                                 | bool                                | false                       | false    |
 | disabledDates | This array defines dates which the user could not select                                                | arras of date \| timestamp(in seconds) | NULL                     | false    |
 | textBlocks    | This Blocks could be used in DATE_TIME Dialog to be displayed between  the calendar and the time select | array of objects                    | NULL                        | false    |
