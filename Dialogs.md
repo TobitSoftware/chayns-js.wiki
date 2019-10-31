@@ -459,6 +459,31 @@ If you want to write your own dialog-tapp, you need to load the dialog-chayns-js
 <script src="https://api.chayns-static.space/js/dialog/v4.0/dialog-chayns.min.js"></script>
 ````
 
+Example:
+
+````javascript
+chayns.dialog.iFrame({
+    url: 'https://tobit.software/Willkommen',
+    waitCursor: true,
+    seamless: true,
+    buttons:[{
+        text: 'OK',
+        buttonType: 1
+    },{
+        text: 'Abbrechen',
+        buttonType: -1
+    }],
+    input: {
+        //Insert own parameters
+        //get id with "chayns.dialog.input.id"
+        id: 12345678,
+        name: 'user01' 
+    }
+});
+
+
+
+
 ### Dialog-chayns-js documentation
 
 You get the full chayns environment in chayns.env, but most of the calls are not supported.
