@@ -443,11 +443,14 @@ Config:
 |---------------|---------------------------------------------------|--------|---------|----------|
 | url           | The url of the site shown in the iFrame           | string | NULL    | true     |
 | input         | Data that will be given in the iFrame at onload. You can find it in ``chayns.env.dialogInput``. | object | NULL    | false    |
+| buttons       | Buttons which displayed in iframe                 | array  | NULL    | false    |
 | seamless      | Removes padding and margin                        | bool   | false   | false    |
 | transparent   | Makes the dialog transparent                      | bool   | false   | false    |
 | waitCursor    | Shows an waitCursor while the site is loading     | bool   | false   | false    |
 | maxHeight     | max-height for dialog content                     | string | NULL    | false    |
 | width         | width for dialog content in px                    | number | NULL    | false    |
+
+
 
 If you want to write your own dialog-tapp, you need to load the dialog-chayns-js instead of the [chayns-js](https://github.com/TobitSoftware/chayns-js).
 
@@ -459,7 +462,7 @@ If you want to write your own dialog-tapp, you need to load the dialog-chayns-js
 <script src="https://api.chayns-static.space/js/dialog/v4.0/dialog-chayns.min.js"></script>
 ````
 
-Example:
+Example project to call iFrame:
 
 ````javascript
 chayns.dialog.iFrame({
@@ -469,18 +472,30 @@ chayns.dialog.iFrame({
     buttons:[{
         text: 'OK',
         buttonType: 1
-    },{
+    },
+    {
         text: 'Abbrechen',
         buttonType: -1
     }],
     input: {
         //Insert own parameters
-        //get id with "chayns.dialog.input.id"
         id: 12345678,
         name: 'user01' 
     }
 });
 ````
+
+Example iFrame project:
+`````javascript
+
+    const id = chayns.dialog.input.id;
+    const name = chayns.dialog.input.name;
+
+
+    //in this project, you must replace the chayns-js to the dialog-chayns-js !
+    //<script src="https://api.chayns-static.space/js/dialog/v4.0/dialog-chayns.min.js"></script>
+
+`````
 
 
 
