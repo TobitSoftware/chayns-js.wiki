@@ -488,9 +488,8 @@ chayns.dialog.iFrame({
 Example iFrame project:
 `````javascript
 
-    const id = chayns.dialog.input.id;
-    const name = chayns.dialog.input.name;
-
+    const {id, name} = chayns.env.dialogInput;
+    
 
     //in this project, you must replace the chayns-js to the dialog-chayns-js !
     //<script src="https://api.chayns-static.space/js/dialog/v4.0/dialog-chayns.min.js"></script>
