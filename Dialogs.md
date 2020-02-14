@@ -462,7 +462,7 @@ If you want to write your own dialog-tapp, you need to load the dialog-chayns-js
 <script src="https://api.chayns-static.space/js/dialog/v4.0/dialog-chayns.min.js"></script>
 ````
 
-Example project to call iFrame:
+Example to call iFrame:
 
 ````javascript
 chayns.dialog.iFrame({
@@ -487,16 +487,12 @@ chayns.dialog.iFrame({
 
 Example iFrame project:
 `````javascript
-
     const {id, name} = chayns.env.dialogInput;
     
 
     //in this project, you must replace the chayns-js to the dialog-chayns-js !
     //<script src="https://api.chayns-static.space/js/dialog/v4.0/dialog-chayns.min.js"></script>
-
 `````
-
-
 
 ### Dialog-chayns-js documentation
 
@@ -506,7 +502,9 @@ Also, there are a few special functions for dialog iFrames.
 
 #### Communication with the tapp
 
-The communication functions are also available in the tapp to communicate with the dialog.
+The communication functions are also available in the tapp to communicate with the dialog. The functions are available both in the iFrame as well as in the tapp.
+
+ApiEvents are processed from the chayns API. They are listed here because the chayns API is also using this functions.
 
 - chayns.dialog.sendData(data, isApiEvent)
     - Allows to send data to the tapp. If isApiEvent is set, the data will only be recognised if getApiEvents is set on the following function.
@@ -519,11 +517,18 @@ The communication functions are also available in the tapp to communicate with t
 
 #### Set button result
 
+You can set a result which will be added in the promise object returned by the dialog call in the tapp. 
+It will only be returned if the user confirms the dialog, e.g. clicks on a button with a positive buttonType.
+
+There are two ways to return a result:
+1. You can set the result immediately after the result-changing event. It's like you refresh your result frequently.
+2. If you want to set the result only when the button gets clicked, you have to register a listener using ``addDialogListener``.
+   After the button is clicked, the buttons will be disabled and the dialog stays open until you set a result using ``setResult``.
+
 - chayns.dialog.setResult(result, register)
     - Sets an result which will be given back to the tapp when user closes the dialog using a positive button. 
-    It can be set at every time. Set register, if you want to be notified before the dialog get closed (by the user).
+    It can be set at every time. You can ignore the register-parameter because it's an internal parameter used by addDialogResultListener and removeDialogResultListener.
 - chayns.dialog.addDialogResultListener(callback)
-    - Registers a listener that will be notified before the dialog gets closed. 
-    After this listener get called, you have to set a result to close the dialog.
+    - Registers a listener that will be notified before the dialog gets closed. After this listener get called, you have to set a result to close the dialog.
 - chayns.dialog.removeDialogResultListener(callback)
     - Removes the listener.
