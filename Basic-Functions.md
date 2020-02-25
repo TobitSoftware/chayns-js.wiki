@@ -545,6 +545,8 @@ Returns the window metrics.
 * scrollTop: int - height to scroll to top
 * windowHeight: int - full height of the window
 * pageYOffset: int - the y offset of the page
+* frameX: int - the x offset of the tapp
+* frameY: int - the y offset of the tapp
 
 ```javascript
 chayns.getWindowMetrics().then(console.log)
@@ -563,7 +565,7 @@ This adds a listener to get the actual height of the tapp. Set startCall to get 
 *   iOS
 
 **Result**
-* int - the heigth
+* int - the height
 
 ```javascript
 chayns.addWindowMetricsListener(console.log, true);
