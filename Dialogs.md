@@ -187,6 +187,7 @@ Config:
 | type        | Defines the type of selectList                                                          | number | 0       | false    |
 | preventCloseOnClick | Prevents Closing on item click if multiselect is disabled                       | bool   | false   | false    |
 | buttons | This Array contains an optional list of individual chayns buttons                      | array | NULL | false    |
+| selectAllButton| Adds a checkbox with the given text of this property which allows you to enable and disable all elements of the select list at the same time. Based on the list items isSelected state the checkbox is enabled or disabled. If all elements of the list are selected, the checkbox will be checked.| string | NULL| false    |
 
 Types:
 
