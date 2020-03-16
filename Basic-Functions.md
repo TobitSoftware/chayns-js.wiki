@@ -645,12 +645,12 @@ Sends an intercom message to the user that belongs to the ID.
 
 **Parameter**
 
-*   userId : string - The id of the user you want to contact.
+*   userId : number - The id of the user you want to contact.
 *   object : object - Has to contain the property text.
 *   text : string - The message you want to send.
 
 ````javascript
-chayns.intercom.sendMessageToUser(chayns.env.user.id, {
+chayns.intercom.sendMessageToUser(userId, {
   text: 'Hi this is a message.'
 }).then((data) => {            
    if(data.status === 200)
@@ -662,7 +662,7 @@ chayns.intercom.sendMessageToUser(chayns.env.user.id, {
 
 ### <a name="sendMessageToGroup">chayns.intercom.sendMessageToGroup(groupId, config)</a>
 
-Sends an intercom message to the user that belongs to the ID.
+Sends an intercom message to the group that belongs to the ID.
 
 **Parameter**
 
