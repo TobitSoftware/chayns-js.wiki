@@ -451,18 +451,6 @@ Config:
 | maxHeight     | max-height for dialog content                     | string | NULL    | false    |
 | width         | width for dialog content in px                    | number | NULL    | false    |
 
-
-
-If you want to write your own dialog-tapp, you need to load the dialog-chayns-js instead of the [chayns-js](https://github.com/TobitSoftware/chayns-js).
-
-````html
-<!-- css styles -->
-<script src="https://api.chayns-static.space/css/v4/compatibility/compatibility.min.js" version="4.2"></script>
-
-<!-- js api -->
-<script src="https://api.chayns-static.space/js/dialog/v4.0/dialog-chayns.min.js"></script>
-````
-
 Example to call iFrame:
 
 ````javascript
@@ -483,16 +471,32 @@ chayns.dialog.iFrame({
         id: 12345678,
         name: 'user01' 
     }
+}).then(data=>{
+    if(data.buttonType === 1){
+        console.log("result", data.value.text);
+    }    
 });
 ````
 
-Example iFrame project:
-`````javascript
-    const {id, name} = chayns.env.dialogInput;
-    
+If you want to write your own dialog-tapp, you need to load the dialog-chayns-js instead of the [chayns-js](https://github.com/TobitSoftware/chayns-js).
 
-    //in this project, you must replace the chayns-js to the dialog-chayns-js !
-    //<script src="https://api.chayns-static.space/js/dialog/v4.0/dialog-chayns.min.js"></script>
+````html
+<!-- css styles -->
+<script src="https://api.chayns-static.space/css/v4/compatibility/compatibility.min.js" version="4.2"></script>
+
+<!-- js api -->
+<script src="https://api.chayns-static.space/js/dialog/v4.0/dialog-chayns.min.js"></script>
+````
+
+Example iFrame project:
+
+`````javascript
+chayns.ready.then(() => {
+    const {id, name} = chayns.env.dialogInput;
+    console.log("input", {id, name});
+    
+    chayns.dialog.setResult({text: "Hello World!"});
+});
 `````
 
 ### Dialog-chayns-js documentation
@@ -528,7 +532,7 @@ There are two ways to return a result:
 
 - chayns.dialog.setResult(result, register)
     - Sets an result which will be given back to the tapp when user closes the dialog using a positive button. 
-    It can be set at every time. You can ignore the register-parameter because it's an internal parameter used by addDialogResultListener and removeDialogResultListener.
+    It can be set at every time. You can ignore the ``register``-parameter because it's an internal parameter used by addDialogResultListener and removeDialogResultListener.
 - chayns.dialog.addDialogResultListener(callback)
     - Registers a listener that will be notified before the dialog gets closed. After this listener get called, you have to set a result to close the dialog.
 - chayns.dialog.removeDialogResultListener(callback)

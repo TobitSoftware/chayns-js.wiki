@@ -439,7 +439,7 @@ Switch to another Tapp.
 
 **Parameter**
 
-*   tapp : object - The id, internalName, showName or position of the tapp to switch to.
+*   tapp : object - The id, internalName, showName or position of the tapp to switch to. You can also set a siteId if the tapp is on another site.
 *   parameter (optional) : string - Parameters that will be passed to the new tapp.
 
 ````javascript
