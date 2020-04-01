@@ -537,3 +537,15 @@ There are two ways to return a result:
     - Registers a listener that will be notified before the dialog gets closed. After this listener get called, you have to set a result to close the dialog.
 - chayns.dialog.removeDialogResultListener(callback)
     - Removes the listener.
+
+#### Close dialog
+
+You can close the dialog with a button type from your iFrame using an api function:
+
+``chayns.dialog.close(buttonType);``
+
+If you don't set the buttonType, the dialog will be cancelled (buttonType -1).
+
+#### Disable buttons
+
+In an iFrame-Dialog, you are able to enable and disable buttons of the dialog. Therefor, we added the function ``chayns.dialog.disableButtons(disable, buttonTypes)``. The first parameter has to be true if the buttons should be disabled or false if the buttons should be enabled. Pass an array of buttonTypes to the second parameter to choose which buttonTypes should be enabled or disabled.
