@@ -809,9 +809,18 @@ This method lets a smartphone vibrate for the given time.
 **Parameter**
 
 *   pattern : int[] - Vibration duration in ms. Default is 150ms. If you provide more than one value, the device will stop vibrating for a moment before each interval. Vibration duration is only supported on Android.
-
+*   iOSFeedbackVibration : int - Defines which iOS feedback style should be executed.  
+    * SelectionChanged: 1
+    * NotificationError: 2
+    * NotificationSuccess: 3
+    * NotificationWarning: 4
+    * Light: 5
+    * Medium: 6
+    * Heavy: 7
+    * Soft: 8
+    * Rigid: 9
 ````javascript
-chayns.vibrate([1000, 100, 1000]);
+chayns.vibrate([1000, 100, 1000], 5);
 ````
 
 * * *
