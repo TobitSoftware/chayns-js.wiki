@@ -258,6 +258,7 @@ This method adds a callback to a queue which will be executed when the tapp gets
 
 *   Android
 *   iOS
+*   Web
 
 **Parameter**
 
@@ -281,6 +282,7 @@ This method removes a callback from a queue which will be executed when the tapp
 
 *   Android
 *   iOS
+*   Web
 
 **Parameter**
 
