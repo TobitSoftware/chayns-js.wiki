@@ -365,6 +365,7 @@ Config:
 | maxInterval   | The max-interval the user has to select in minutes                                                      | number                              | null                        | false    |
 | disabledIntervals | Allows to disable intervals                                                                         | array of interval objects           | null                        | false    |
 | disabledWeekDayIntervals | Allows to disable intervals for every weekday, e.g. tuesdays, 7:00-9:30                      | array of weekdays                   | null                        | false    |
+| getLocalTime | The dialog will return the timestamp in the local timezone with the date from preSelect                  | bool                                | false                       | false    |
 
 **Note:** If yearSelect is set, the minDate will be set on default to 1.1.1900 and maxDate to now + 10 Years.
 
