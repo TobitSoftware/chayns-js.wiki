@@ -451,6 +451,7 @@ Config:
 | waitCursor    | Shows an waitCursor while the site is loading     | bool   | false   | false    |
 | maxHeight     | max-height for dialog content                     | string | NULL    | false    |
 | width         | width for dialog content in px                    | number | NULL    | false    |
+| customTransitionTimeout | Disables dialog transition on close, close after timeout | number | NULL | false |
 
 Example to call iFrame:
 
