@@ -369,14 +369,24 @@ Config:
 
 **Note:** If yearSelect is set, the minDate will be set on default to 1.1.1900 and maxDate to now + 10 Years.
 
-Interval-object:
+**Interval-object**
 
 | Property | Description           | Type                       |
 |----------|-----------------------|----------------------------|
 | start    | start of the interval | date/timestamp(in seconds) |
 | end      | end of the interval   | date/timestamp(in seconds) |
 
-Disabled weekday example (mondays till 6:00am and from 8:00pm and wednesdays 5:00am till 7:30am):
+**Disabled interval example**
+````js
+[
+    {
+      start: Date.now() / 1000 + 60 * 60 * 24 * 2,
+      end: Date.now() / 1000 + 60 * 60 * 24 * 5
+    },
+]
+````
+
+**Disabled weekday example** (mondays till 6:00am and from 8:00pm and wednesdays 5:00am till 7:30am):
 ````js
 [
   [
@@ -391,7 +401,7 @@ Disabled weekday example (mondays till 6:00am and from 8:00pm and wednesdays 5:0
   [
     {
       start: 5*60,
-      end: 7,5*60
+      end: 7.5*60
     }
   ]
 ]
