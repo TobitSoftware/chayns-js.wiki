@@ -7,55 +7,40 @@ To implement dynamic content or to use function like a login or native smartphon
 *   [chayns.addAccessTokenChangeListener(callback)](#addAccessTokenChangeListener)
 *   [chayns.removeAccessTokenChangeListener(callback)](#removeAccessTokenChangeListener)
 *   [chayns.refreshAccessToken()](#refreshAccessToken)
-
 *   [chayns.activateAdminMode(callback)](#activateAdminMode)
 *   [chayns.deactivateAdminMode(callback)](#deactivateAdminMode)
 *   [chayns.addAdminSwitchListener(callback)](#addAdminSwitchListener)
 *   [chayns.removeAdminSwitchListener(callback)](#removeAdminSwitchListener)
-
 *   [chayns.getUser(config)](#getUser)
-
 *   [chayns.allowRefreshScroll()](#allowRefreshScroll)
 *   [chayns.disallowRefreshScroll()](#disallowRefreshScroll)
-
 *   [chayns.addOnActivateListener(callback)](#addOnActivateListener)
 *   [chayns.removeOnActivateListener(callback)](#removeOnActivateListener)
 *   [chayns.addNetworkChangeListener(callback)](#addNetworkChangeListener)
 *   [chayns.removeNetworkChangeListener(callback)](#removeNetworkChangeListener)
-
 *   [chayns.addNfcListener(callback)](#addNfcListener)
 *   [chayns.removeNfcListener(callback)](#removeNfcListener)
-
 *   [chayns.scanQRCode()](#scanQRCode)
 *   [chayns.cancelScanQrCode()()](#cancelScanQrCode)
 *   [chayns.createQRCode(text)](#createQRCode)
-
 *   [chayns.navigateBack()](#navigateBack)
 *   [chayns.selectTapp(tapp, parameter)](#selectTapp)
-
 *   [chayns.openUrl(config)](#openUrl)
 *   [chayns.closeUrl()](#closeUrl)
 *   [chayns.openUrlInBrowser(url)](#openUrlInBrowser)
-
 *   [chayns.getGeoLocation()](#getGeoLocation)
 *   [chayns.addGeoLocationListener(callback)](#addGeoLocationListener)
 *   [chayns.removeGeoLocationListener(callback)](#removeGeoLocationListener)
-
 *   [chayns.getAvailableSharingServices()](#getAvailableSharingServices)
 *   [chayns.share(config)](#share)
-
 *   [chayns.intercom.sendMessageToUser(userId, config)](#)
 *   [chayns.intercom.sendMessageToGroup(groupId, config)](#)
 *   [chayns.intercom.sendMessageToPage(config)](#)
-
 *   [chayns.enableDisplayTimeout()](#enableDisplayTimeout)
 *   [chayns.disableDisplayTimeout()](#disableDisplayTimeout)
-
 *   [chayns.setSubTapp(config)](#setSubTapp)
 *   [chayns.removeSubTapp(config)](#removeSubTapp)
-
 *   [chayns.vibrate(pattern)](#vibrate)
-
 *   [chayns.getWindowMetrics()](#getWindowMetrics)
 *   [chayns.addWindowMetricsListener(callback, startCall)](#addWindowMetrics)
 *   [chayns.removeWindowMetricsListener(callback)](#removeWindowMetrics)
@@ -64,10 +49,8 @@ To implement dynamic content or to use function like a login or native smartphon
 *   [chayns.addScrollListener(callback, throttle)](#addScrollListener)
 *   [chayns.removeScrollListener(callback, throttle)](#removeScrollListener)
 *   [chayns.setScreenOrientation(orientation)](#setScreenOrientation)
-
 *   [chayns.findSite(name, skip, take)](#findSite)
 *   [chayns.findUser(name, skip, take)](#findUser)
-
 *   [chayns.getLastPushNotification()](#getLastPushNotification)
 *   [chayns.getWebviewOptions()](#getWebviewOptions)
 
@@ -465,6 +448,7 @@ Opens an URL in the chayns environment.
 *   darkenBackground - (optional/ only web) : boolean - Defines wether the background should be dark or not.
 *   fullSize - (optional/ only web) : boolean - Defines wether the Url should be opened in an full size or not.
 *   width - (optional/ only web) : number - Width of the opened window.
+*   chayns - (optional/ only app): boolean - Use location webView
 
 ````javascript
 chayns.openUrl({
