@@ -137,7 +137,7 @@ Config:
 | textColor       | The color of the text.                           | string | NULL                | false    |
 | buttons         | The buttons the user could interact with         | array  | defaultButtons      | false    |
 | type            | The type of input                                | number | 2                   | false    |
-| regex           | Regex for validation                             | string | NULL                | false    |
+| regex           | Regex for validation (type has to be set)        | string | NULL                | false    |
 | formatter       | Function to format the input (type has to be set)| func   | NULL                | false    |
 | pattern         | Pattern set to the input. Can be used to get another keyboard on iOS \*. | string | NULL | false    |
 | disableButtonTypes | ButtonTypes to disable with regex               | array of number | all buttonTypes > 0 | false    |
