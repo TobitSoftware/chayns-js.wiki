@@ -9,7 +9,7 @@ To implement dynamic content or to use function like a login or native smartphon
 *   [chayns.refreshAccessToken()](#refreshAccessToken)
 *   [chayns.activateAdminMode(callback)](#activateAdminMode)
 *   [chayns.deactivateAdminMode(callback)](#deactivateAdminMode)
-*   [chayns.addAdminSwitchListener(callback)](#addAdminSwitchListener)
+*   [chayns.addAdminSwitchListener(callback, forceReload)](#addAdminSwitchListener)
 *   [chayns.removeAdminSwitchListener(callback)](#removeAdminSwitchListener)
 *   [chayns.getUser(config)](#getUser)
 *   [chayns.allowRefreshScroll()](#allowRefreshScroll)
@@ -142,9 +142,9 @@ This method will deactivate the admin mode.
 
 * * *
 
-### <a name="addAdminSwitchListener">chayns.addAdminSwitchListener(callback)</a>
+### <a name="addAdminSwitchListener">chayns.addAdminSwitchListener(callback, forceReload = true)</a>
 
-This method will prevent reloading and adds a callback to the queue of functions called after switching the admin mode. 
+This method will prevent reloading and adds a callback to the queue of functions called after switching the admin mode. If the function is called with forceReload false the tapp will reload.
 
 **Parameter**
 
