@@ -492,14 +492,15 @@ This method determines your location. If you want to track a route, use addGeoLo
 
 **Result**
 
-*   longitude : double - The longitude of the current position.
-*   latitude : double - The latitude of the current position.
-*   accuracy : double - The accuracy of the current position.
+*   `longitude` : double - The longitude of the current position.
+*   `latitude` : double - The latitude of the current position.
+*   `accuracy` : double - The accuracy of the current position.
+*   `isAccurate` : boolean - _iOS-only_. Whether the user has enabled precise location access.
 
 In case of an error, the promise will be rejected with the following result:
 
-*   code : integer - The error code
-*   message : string - The error message
+*   `code` : integer - The error code
+*   `message` : string - The error message
 
 ````javascript
 chayns.getGeoLocation().then(function(result) {
