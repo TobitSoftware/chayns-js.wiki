@@ -11,6 +11,7 @@
     6. [Parameters](https://github.com/TobitSoftware/chayns-js/wiki/Environmental-Variables#Parameters)
     7. [Environment](https://github.com/TobitSoftware/chayns-js/wiki/Environmental-Variables#Environment)
 5. [Basic Functions](https://github.com/TobitSoftware/chayns-js/wiki/Basic-Functions)
+   1.  [Intercom](https://github.com/TobitSoftware/chayns-js/wiki/Intercom)
 6. [UI Functions](https://github.com/TobitSoftware/chayns-js/wiki/UI-Functions)
     1. [WaitCursor](https://github.com/TobitSoftware/chayns-js/wiki/UI-Functions#WaitCursor)
     2. [FloatingButton](https://github.com/TobitSoftware/chayns-js/wiki/UI-Functions#FloatingButton)

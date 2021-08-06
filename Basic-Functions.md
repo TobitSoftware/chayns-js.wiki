@@ -33,9 +33,6 @@ To implement dynamic content or to use function like a login or native smartphon
 *   [chayns.removeGeoLocationListener(callback)](#removeGeoLocationListener)
 *   [chayns.getAvailableSharingServices()](#getAvailableSharingServices)
 *   [chayns.share(config)](#share)
-*   [chayns.intercom.sendMessageToUser(userId, config)](#)
-*   [chayns.intercom.sendMessageToGroup(groupId, config)](#)
-*   [chayns.intercom.sendMessageToPage(config)](#)
 *   [chayns.enableDisplayTimeout()](#enableDisplayTimeout)
 *   [chayns.disableDisplayTimeout()](#disableDisplayTimeout)
 *   [chayns.setSubTapp(config)](#setSubTapp)
@@ -55,6 +52,8 @@ To implement dynamic content or to use function like a login or native smartphon
 *   [chayns.getWebviewOptions()](#getWebviewOptions)
 
 **All functions listed below are supported on Android, iOS and in the chaynsWeb, if not mentioned separately.**
+
+> **Information:** The intercom functions moved to the [the intercom section](Intercom.md).
 
 * * *
 
@@ -629,68 +628,6 @@ This method returns a list of installed share/social media apps.
 
 ````javascript
 chayns.getAvailableSharingServices().then(console.log);
-````
-
-* * *
-
-### <a name="sendMessageToUser">chayns.intercom.sendMessageToUser(userId, config)</a> - [Snippet](https://github.com/TobitSoftware/chayns-snippets/blob/master/Frontend/IntercomMessageToUser.md)
-
-Sends an intercom message to the user that belongs to the ID.
-
-**Parameter**
-
-*   userId : number - The id of the user you want to contact.
-*   object : object - Has to contain the property text.
-*   text : string - The message you want to send.
-
-````javascript
-chayns.intercom.sendMessageToUser(userId, {
-  text: 'Hi this is a message.'
-}).then((data) => {            
-   if(data.status === 200)
-       chayns.dialog.alert('','thank you');
-});
-````
-
-* * *
-
-### <a name="sendMessageToGroup">chayns.intercom.sendMessageToGroup(groupId, config)</a>
-
-Sends an intercom message to the group that belongs to the ID.
-
-**Parameter**
-
-*   groupId : string - The id of a group of the current site.
-*   object : object - Has to contain the property text.
-*   text : string - The message you want to send.
-
-````javascript
-chayns.intercom.sendMessageToGroup(1, { //groupId 1 = chayns manager
-  text: 'Hi this is a message.'
-}).then((data) => {            
-   if(data.status === 200)
-       chayns.dialog.alert('','thank you');
-});
-````
-
-* * *
-
-### <a name="sendMessageToPage">chayns.intercom.sendMessageToPage(config)</a> - [Snippet](https://github.com/TobitSoftware/chayns-snippets/blob/master/Frontend/IntercomMessageToPage.md)
-
-Sends an intercom message to the staff of the page.
-
-**Parameter**
-
-*   object : object - Has to contain the property text.
-*   text : string - The message you want to send.
-
-````javascript
-chayns.intercom.sendMessageToPage({ 
-            text: 'Hi this is a message.'
-        }).then(function(data){            
-            if(data.status == 200)
-               chayns.dialog.alert('','thank you');
-        });
 ````
 
 * * *
