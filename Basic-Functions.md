@@ -53,7 +53,7 @@ To implement dynamic content or to use function like a login or native smartphon
 
 **All functions listed below are supported on Android, iOS and in the chaynsWeb, if not mentioned separately.**
 
-> **Information:** The intercom functions moved to the [the intercom section](Intercom.md).
+> **Information:** The intercom functions moved to the [the intercom section](Intercom).
 
 * * *
 
