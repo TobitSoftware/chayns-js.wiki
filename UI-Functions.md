@@ -17,12 +17,14 @@ Shows a circular wait cursor in the center of the screen, colored in the Tapps c
 
 ***
 
-### <a name="showWaitCursor">chayns.showWaitCursor(text, timeout)</a>
+### <a name="showWaitCursor">chayns.showWaitCursor(text, timeout, action, {progress, progressText} = {})</a>
 Shows the WaitCursor. After the timeout (default 5 seconds) the wait cursor will show a text.
 
 **Parameter**
 * text (optional) : string - The Text that will be shown after the timeout.
 * timeout (optional) : int - The time, after the wait cursor will show the text.
+* progress (optional) : int - progress of the progress bar
+* progressText (optional) : string - Text under the progress bar
 
 ```JavaScript
 chayns.showWaitCursor()
@@ -30,11 +32,14 @@ chayns.showWaitCursor()
 
 ***
 
-### <a name="hideWaitCursor">chayns.hideWaitCursor()</a>
+### <a name="hideWaitCursor">chayns.hideWaitCursor(disappearTimeout)</a>
 Hides the wait cursor.
 
+**Parameter**
+* disappearTimeout (optional) : number - The time after the waitcursor disappears.
+
 ```JavaScript
-chayns.hideWaitCursor()
+chayns.hideWaitCursor(disappearTimeout)
 ```
 
 ## <a name="floatingbutton">Floating Button</a>
